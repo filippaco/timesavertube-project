@@ -16,30 +16,20 @@ const rf = ref(db, PATH)
 
 
 function modelToPersistence(model) {
-    function getDishIdACB(dish){return dish.id}
-    function sortACB(a,b){return a-b} 
+
 
     return{
-        numberOfGuests: model.numberOfGuests,
-        dishes: model.dishes.map(getDishIdACB).sort(sortACB),
-        currentDish: model.currentDish
+  
     }
 }
 
 function persistenceToModel(data,model){
     
     if (!data) {
-    model.numberOfGuests = 2;
+    //default data
     return Promise.resolve(model);
     }    
 
-    model.setNumberOfGuests(data?.numberOfGuests || 2);
-    //model.dishes = data.dishes; 
-    model.setCurrentDish(data?.currentDish);
-
-    function saveToModelACB(dishes){model.dishes = dishes;}
-
-    return getMenuDetails(data.dishes ?? []).then(saveToModelACB); 
 }
 
 
@@ -69,7 +59,7 @@ export default function connectToFirebase(model, watchFunction) {
     readFromFirebase(model);
 
     function checkACB() { 
-        return [model.numberOfGuests, model.dishes, model.currentDish] };
+        //TO DO
         
     function saveACB(){
         return saveToFirebase(model);
