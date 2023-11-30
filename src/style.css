@@ -1,0 +1,65 @@
+/* A debug class, used to separate components graphically during development */
+
+.debug {
+    border-style:solid;
+    
+}  
+
+.right {
+    text-align:right;
+}
+
+.left {
+    text-align:left;
+}
+
+.center {
+    text-align:center;
+}
+
+@media screen and (min-width: 768px){
+.horizontalFlexParent{ 
+    display:flex;  
+    height:100vh;
+  } 
+
+
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+    max-width: 300px;
+    height: 100vh;
+    padding: 20px;
+    border-style: solid;
+  }
+  
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+    height:100%;
+  }
+
+  .searchResultsBody {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .searchResults {
+    display: grid;
+    padding: 10px; 
+    text-align: center; 
+    cursor: pointer;
+  }
+
+  .dishItem {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 200px;
+    max-height: 200px;
+    margin-bottom: 10px;
+  }
+}
