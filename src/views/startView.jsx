@@ -21,9 +21,16 @@ function StartView(props){
                 placeholder="Enter text..."
             ></input>
             <button onClick={SearchACB} name="Search" type="button">Search</button>
-            {/* Here we're also gonna add the progression bar */}
+                  {/* Progress Bar */}
+            {props.loading && (
+            <progress
+            value={props.progress || 0}
+            max="100"
+            style={{ width: '100%' }}
+            ></progress>
+            )}
         </div>
-    )
+  );
 
 }
 
