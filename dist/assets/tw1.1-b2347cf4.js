@@ -1,1 +1,0 @@
-import{r as t}from"./teacherRender-bcc3a1a9.js";import"./preload-helper-cf010ec4.js";import"./teacherFetch-a8835856.js";import"./mobx.esm-ed599f68.js";import"./shim-0b902144.js";import"./reactivity.esm-bundler-dd7784a5.js";t(React.createElement("div",null,"Hello DH2642 student!"),document.getElementById("root"));

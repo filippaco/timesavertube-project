@@ -60,7 +60,8 @@ export default function connectToFirebase(model, watchFunction) {
 
     function checkACB() { 
         //TO DO
-        
+    }
+    
     function saveACB(){
         return saveToFirebase(model);
     }

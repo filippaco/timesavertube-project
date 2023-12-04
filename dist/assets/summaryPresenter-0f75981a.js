@@ -1,1 +1,0 @@
-import r from"./summaryView-a0047a3e.js";import"./utilities-0a6380c2.js";import"./dishesConst-c8e864fd.js";/* empty css              */function n(e){return React.createElement(r,{people:e.model.numberOfGuests,ingredients:[]})}export{n as default};

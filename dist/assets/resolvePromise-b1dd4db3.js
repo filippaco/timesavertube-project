@@ -1,1 +1,0 @@
-function i(l,n){if(l===null)return;n.promise=l,n.data=null,n.error=null;const u=l;function o(r){n.promise===u&&(n.data=r)}function f(r){n.promise===u&&(n.error=r)}return l.then(o).catch(f)}export{i as default};
