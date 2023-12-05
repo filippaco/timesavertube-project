@@ -10,7 +10,7 @@ function StartView(props){
         props.searchTextEvent(value)
       }
 
-      
+
     return (
         <div className="searchBar">
             <input className="Bar" 
@@ -22,13 +22,9 @@ function StartView(props){
             ></input>
             <button onClick={SearchACB} name="Search" type="button">Search</button>
                   {/* Progress Bar */}
-            {props.loading && (
-            <progress
-            value={props.progress || 0}
-            max="100"
-            style={{ width: '100%' }}
-            ></progress>
-            )}
+                  <progress className="progression-bar" value={progress} max="100">
+      Loading
+    </progress>
         </div>
   );
 
