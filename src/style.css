@@ -62,4 +62,42 @@
     max-height: 200px;
     margin-bottom: 10px;
   }
+  .topFlexChild {
+    flex: 0.8;    
+  }
+  .middleFlexChild {
+    flex: 0.8;
+    margin-top: 3%;    
+  }
+  .lastFlexChild {
+    flex: 0.8;
+    margin-top: 270px;    
+  }
+  .buttonsParent {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* This will align the buttons at the bottom */
+    height: 100%; /* Full height to push content to the bottom */
+  }
+  
+  .topFlexChild, .middleFlexChild, .lastFlexChild {
+    flex: none; /* Prevents flex-grow and flex-shrink */
+    align-items: center; /* Center the button horizontally */
+    justify-content: center; /* Center the button vertically */
+  }
+  
+  .button {
+    background-color: #00A36C; /* Green background */
+    color: white; /* White text */
+    width: 150px; /* Fixed width */
+    border: none; /* No border */
+    padding: 10px; /* Padding inside the buttons */
+    margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+    cursor: pointer; /* Pointer cursor on hover */
+  }
+  
+  .marginButton {
+    margin-right: 10px; /* Replace with the desired margin */
+    margin-bottom: 20px; /* Add some space below the button */
+  }
 }

@@ -1,55 +1,26 @@
-import Summary from "./summaryPresenter.jsx";
-import Sidebar from "./sidebarPresenter.jsx";
-import Search from "./searchPresenter.jsx";
-import Details from "./detailsPresenter.jsx";
 
+import Options from "./optionsPresenter.jsx"; // Ensure this is the correct component name
 
-import {  createHashRouter,  RouterProvider, useParams} from "react-router-dom";
+import { createHashRouter, RouterProvider } from "react-router-dom";
 import { observer } from "mobx-react-lite";
 
-
-function makeRouter(model){
+function makeRouter(model) {
     return createHashRouter([
         {
-            path: "/",
-            element: <Search model={model}/> ,
-          },
-        
-        {
-            path: "/search",
-            element: <Search model={model}/> ,
+            path: "/", // This is the root route
+            element: <Options model={model}/> , // This will render the Options view
         },
-
-        {
-          path: "/summary",
-          element: <Summary model={model}/> ,
-        },
-
-        { 
-          path: "/details", 
-          element: <Details model={model}/>,
-        }
-      ])
+    ]);
 }
 
-export default observer(    
-function ReactRoot(props){
-    if (!props.model.ready){
-      return <img src="https://brfenergi.se/iprog/loading.gif" alt="Loading" />;
+export default observer(function ReactRoot(props) {
+    if (!props.model.ready) {
+        return <img src="https://brfenergi.se/iprog/loading.gif" alt="Loading" />;
     }
 
-    return (<div class="horizontalFlexParent">
-                <div class="sidebar">
-                
-                <Sidebar model={props.model} />
-                
-                </div>       
-
-                <div class="mainContent">
-                
-                    <RouterProvider router={makeRouter(props.model)}/>
-
-                </div>
+    return (
+            <div className="mainContent">
+                <RouterProvider router={makeRouter(props.model)}/>
             </div>
-           );
+    );
 });
