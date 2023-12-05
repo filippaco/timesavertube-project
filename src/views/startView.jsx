@@ -23,7 +23,7 @@ function StartView(props){
             <button onClick={SearchACB} name="Search" type="button">Search</button>
                   {/* Progress Bar */}
                   <progress className="progression-bar" value={progress} max="100">Loading</progress>
-        </div>
+                   </div>
   );
 
 }
