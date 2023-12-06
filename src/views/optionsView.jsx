@@ -1,26 +1,57 @@
-import "/src/style.css"
+import React from 'react';
+import "/src/style.css"; // Ensure this path is correct and the file contains necessary styles
 
-export default function OptionsView() {
-  return ( 
-    <div className="buttonsParent">
-      <div className="topFlexChild">
-        <button className="button" onClick={() => alert('Summary clicked!')}>
-          Summary
-        </button>
+function OptionsView() {
+
+  return (
+    <div className='layoutFlex'>
+      <div className='leftSide'>
+        <h1>Cutest Cat Video Of All Time!!!!!</h1>  
+        <p>[Soft piano music playing]
+        [Giggles] "Look at this little furball!"
+        "Hey, everyone! It's playtime with my adorable kitten!"
+        [Kitten meows softly]
+        "Isn't he just the cutest thing ever?"
+        [Camera zooms in on the tiny kitten playing]
+        "We've got some toys today. Let's see what he likes!"
+        [Rustling sound as the girl takes out toys]
+        "Oh, he's pouncing! Look at those tiny claws!"
+        [Kitten makes a playful chirping noise]
+        "I can't get enough of his little purrs!"
+        [Camera angle changes to capture their interaction]
+        "Who knew a tiny kitten could bring so much joy?"
+        [Girl softly sings a lullaby while petting the kitten]
+        "Cuteness overload! I can't handle it!"
+        [Kitten stretches and yawns]
+        "Thanks for joining us in this precious moment."
+        [Video ends with the girl and kitten snuggling]
+        </p>
       </div>
-      <div className="middleFlexChild">
-        <button className="button" onClick={() => alert('Sentiment Analysis clicked!')}>
-          Sentiment Analysis
-        </button>
-      </div>
-      <div className="lastFlexChild">
-        <button className="button marginButton" onClick={() => alert('New clicked!')}>
-          New
-        </button>
-        <button className="button" onClick={() => alert('Save clicked!')}>
-          Save
-        </button>
+    
+      <div className='righSide'>
+        <div className="buttonsParent">
+          <div className="topFlexChild">
+            <button className="button">
+              Summary
+            </button>
+          </div>
+          <div className="middleFlexChild">
+            <button className="button">
+              Sentiment Analysis
+            </button>
+          </div>
+          <div className="lastFlexChild">
+            <button className="button marginButton">
+              New
+            </button>
+            <button className="button">
+              Save
+            </button>
+          </div>
+        </div>
       </div>
     </div>
-  )
+  );
 }
+
+export default OptionsView;

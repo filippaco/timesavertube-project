@@ -62,6 +62,20 @@
     max-height: 200px;
     margin-bottom: 10px;
   }
+
+  .layoutFlex {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+  }
+
+  .leftSide {
+    flex:0.8;
+    max-width: 30%;
+  }
+  .rightSide {
+    flex:0.8;
+  }
   .topFlexChild {
     flex: 0.8;    
   }
@@ -71,12 +85,11 @@
   }
   .lastFlexChild {
     flex: 0.8;
-    margin-top: 270px;    
+    margin-top: 200px;    
   }
   .buttonsParent {
     display: flex;
     flex-direction: column;
-    justify-content: flex-end; /* This will align the buttons at the bottom */
     height: 100%; /* Full height to push content to the bottom */
   }
   
