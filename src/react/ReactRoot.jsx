@@ -7,10 +7,10 @@ function makeRouter(model) {
   return createHashRouter([
     {
       path: "/",
-      element: <OptionsView model={model} />,
+      element: <StartView model={model} />,
     },
     {
-      path: "/options",
+      path: "/options", // Enter this in the browawe to see this file: http://localhost:8080/#/options
       element: <OptionsView model={model} />,
     },
   ]);
