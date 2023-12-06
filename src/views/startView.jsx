@@ -5,9 +5,11 @@ import timesavertube from './timesavertube.jpeg'
 
 function StartView(props) {
   const [summary, setSummary] = useState(null);
-
+  const [startSearching, setStartSearching] = useState(false)
+  console.log(props.model)
   useEffect(() => {
     if (props.text) {
+    console.log(props.text)
       // For testing purposes, use a placeholder text
       const placeholderText = 'This is a placeholder summary';
       
@@ -27,6 +29,8 @@ function StartView(props) {
 
   function SearchACB() {
     props.searchEvent();
+    //Run the API function HERE!!
+    //setStartSearching(true)
   }
 
   function searchTextACB(value) {
@@ -54,8 +58,9 @@ function StartView(props) {
         Start
       </button>
 
-      {/* Progress Bar */}
-      {props.loading && (
+      {/* Progress Bar, lägg till if sats för när den nått 100? */}
+    
+      {true && startSearching && (
         <progress
           value={props.progress || 0}
           max="100"
