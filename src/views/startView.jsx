@@ -27,15 +27,20 @@ function StartView(props) {
     }
   }, [props.text]);
 
-  function SearchACB() {
-    props.searchEvent();
-    //Run the API function HERE!!
-    setStartSearching(true)
-  }
+
+
+
 
   function searchTextACB(value) {
     props.searchTextEvent(value);
   }
+
+  function searchNowACB() {
+    //Run the API function HERE!!
+
+    props.searchNowEvent()
+  }
+  
 
   return (
     <div className="searchBar">
@@ -54,7 +59,7 @@ function StartView(props) {
         value={props.text || ""}
         placeholder="Enter video URL..."
       ></input>
-      <button onClick={SearchACB} name="Search" type="button">
+      <button onClick={searchNowACB} name="Search" type="button">
         Start
       </button>
 
