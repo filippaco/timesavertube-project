@@ -2,7 +2,7 @@ import React from 'react';
 import "/src/style.css"; // Ensure this path is correct and the file contains necessary styles
 
 function OptionsView() {
-
+// comment
   return (
     <div className='layoutFlex'>
       <div className='leftSide'>
