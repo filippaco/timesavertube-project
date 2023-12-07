@@ -15,7 +15,7 @@ export default {
     this.searchParams.query = text;
   },
 
-
+}
 
 
 
