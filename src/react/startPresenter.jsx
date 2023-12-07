@@ -34,8 +34,8 @@ observer(
         <div>
     <StartView
     text = {props.model.searchParams.query}
+    searchTextEvent={handleTextChangeACB}
     searchNowEvent={handleSearchNowACB}
-    
     />;
         </div>
     );
