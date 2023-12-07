@@ -52,7 +52,7 @@ function StartView(props) {
           searchTextACB(e.target.value);
         }}
         value={props.text || ""}
-        placeholder="Enter text..."
+        placeholder="Enter video URL..."
       ></input>
       <button onClick={SearchACB} name="Search" type="button">
         Start
