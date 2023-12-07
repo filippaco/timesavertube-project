@@ -1,8 +1,20 @@
-import React from 'react';
 import "/src/style.css"; // Ensure this path is correct and the file contains necessary styles
-
+import { createSummary } from '../ourSource'; // Adjust the path as needed
+import React, { useState } from 'react';
 function OptionsView() {
-// comment
+  const [apiResponse, setApiResponse] = useState('');
+
+  const handleSummaryClick = () => {
+    const text = "Your text to summarize"; // Replace with actual text or state variable
+    createSummary(text)
+      .then(response => {
+        setApiResponse(JSON.stringify(response));
+      })
+      .catch(error => {
+        console.error('Error:', error);
+        setApiResponse('Error: ' + error.message);
+      });
+  };
   return (
     <div className='layoutFlex'>
       <div className='leftSide'>
@@ -36,9 +48,10 @@ function OptionsView() {
             </button>
           </div>
           <div className="middleFlexChild">
-            <button className="button">
-              Sentiment Analysis
+            <button className="button" onClick={handleSummaryClick}>
+              TESTING API
             </button>
+            {apiResponse && <div className="apiResponse">API call response: {apiResponse}</div>}
           </div>
           <div className="lastFlexChild">
             <button className="button marginButton">
