@@ -6,16 +6,7 @@ export default
 observer(
     function Start(props){
 
-
-
-
-
-
-
-
     // function for conditional rendering?
-
-
 
     
     //event handlers here (handle text changes, handle type changes, handle search initiation)
@@ -29,6 +20,7 @@ observer(
         props.model.doSearch(props.model.searchParams);
     }
 
+    
     // render search component
     return (
         <div>

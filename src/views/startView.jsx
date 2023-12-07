@@ -53,9 +53,7 @@ function StartView(props) {
       
       <input
         className="Bar"
-        onChange={(e) => {
-          searchTextACB(e.target.value);
-        }}
+        onChange={searchTextACB}
         value={props.text || ""}
         placeholder="Enter video URL..."
       ></input>
