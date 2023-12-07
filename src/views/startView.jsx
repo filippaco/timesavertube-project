@@ -30,7 +30,7 @@ function StartView(props) {
   function SearchACB() {
     props.searchEvent();
     //Run the API function HERE!!
-    //setStartSearching(true)
+    setStartSearching(true)
   }
 
   function searchTextACB(value) {
