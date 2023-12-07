@@ -65,9 +65,11 @@
 
   .layoutFlex {
     display: flex;
-    flex-direction: row;
-    height: 100%;
+    justify-content: center; /* Aligns items on the main axis (horizontal by default) */
+    align-items: center; /* Aligns items on the cross axis (vertical by default) */
+    height: 100vh; /* Sets the height of the container to fill the viewport */
   }
+  
 
   .leftSide {
     flex:0.8;
