@@ -37,8 +37,7 @@ function StartView(props) {
 
   function searchNowACB() {
     //Run the API function HERE!!
-
-    props.searchNowEvent()
+    window.location.hash = '/options'
   }
   
 
@@ -60,6 +59,8 @@ function StartView(props) {
       <button onClick={searchNowACB} name="Search" type="button">
         Start
       </button>
+
+  
 
       {/* Progress Bar, lägg till if sats för när den nått 100? */}
     
