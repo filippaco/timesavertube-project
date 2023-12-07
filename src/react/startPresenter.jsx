@@ -9,7 +9,7 @@ observer(
     // function for conditional rendering?
 
     
-    //event handlers here (handle text changes, handle type changes, handle search initiation)
+    //event handlers here (handle text changes, handle search initiation)
 
     function handleTextChangeACB(value) {
         // Call the provided event handler with the new text
@@ -23,13 +23,10 @@ observer(
     
     // render search component
     return (
-        <div>
-    <StartView
-    text = {props.model.searchParams.query}
-    searchTextEvent={handleTextChangeACB}
-    searchNowEvent={handleSearchNowACB}
-    />;
-        </div>
-    );
-    }
-);
+          <StartView
+            text={props.model.searchParams.query}
+            searchTextEvent={handleTextChangeACB}
+            searchNowEvent={handleSearchNowACB}
+          />
+      );
+});
