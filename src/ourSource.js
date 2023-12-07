@@ -1,3 +1,4 @@
+import { API_KEY } from "./apiConfig";
 
 export function createSummary(text) {
 	const url = 'https://text-analysis12.p.rapidapi.com/summarize-text/api/v1.1';
@@ -6,14 +7,14 @@ export function createSummary(text) {
 	  method: 'POST',
 	  headers: {
 		'Content-Type': 'application/json',
-		'X-RapidAPI-Key': '2c3a9a609fmsh9316c2b526c3b45p15915bjsna4e0814e48f0',
+		'X-RapidAPI-Key': API_KEY,
 		'X-RapidAPI-Host': 'text-analysis12.p.rapidapi.com',
 	  },
 	  body: JSON.stringify({
 		language:"english",
-		"summary_percent": 10,
-		text: `Cutest Cat Video Of All Time!!!!!</h1>  
-		<p>[Soft piano music playing]
+		"summary_percent": 100,
+		text: `Cutest Cat Video Of All Time!!!!!
+		[Soft piano music playing]
 		[Giggles] "Look at this little furball!"
 		"Hey, everyone! It's playtime with my adorable kitten!"
 		[Kitten meows softly]
@@ -39,7 +40,7 @@ export function createSummary(text) {
   }
   
   function keepSummaryACB(text){
-	return text.summary
+	return console.log(text.summary)
   }
   
   function responseACB(resp) {
