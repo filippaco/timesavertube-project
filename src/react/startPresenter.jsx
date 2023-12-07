@@ -6,12 +6,38 @@ export default
 observer(
     function Start(props){
 
+
+
+
+
+
+
+
     // function for conditional rendering?
 
 
+
+    
     //event handlers here (handle text changes, handle type changes, handle search initiation)
 
+    function handleTextChangeACB(value) {
+        // Call the provided event handler with the new text
+        props.model.setSearchQuery(value);
+    }
+
+    function handleSearchNowACB() {
+        props.model.doSearch(props.model.searchParams);
+    }
+
     // render search component
-    return <StartView/>;
+    return (
+        <div>
+    <StartView
+    text = {props.model.searchParams.query}
+    searchNowEvent={handleSearchNowACB}
+    
+    />;
+        </div>
+    );
     }
 );
