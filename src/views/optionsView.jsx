@@ -5,8 +5,8 @@ function OptionsView() {
   const [apiResponse, setApiResponse] = useState('');
 
   const handleSummaryClick = () => {
-    const text = `Cutest Cat Video Of All Time!!!!!</h1>  
-    <p>[Soft piano music playing]
+    const text = `Cutest Cat Video Of All Time!!!!!  
+    [Soft piano music playing]
     [Giggles] "Look at this little furball!"
     "Hey, everyone! It's playtime with my adorable kitten!"
     [Kitten meows softly]
