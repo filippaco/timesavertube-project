@@ -15,6 +15,9 @@ Future plans include implementing built-in JavaScript methods to allow users to 
 - We have setup the basic framework code. 
 - Showing the data from one API call.
 - Utilized a text analysis API to perform summarization. 
+- Configured API settings in `apiConfig.js` for secure communication.
+- Set up routing using `react-router-dom` in `ReactRoot.jsx` to navigate between views.
+- Created a `startPresenter.jsx` file to manage the presentation logic for the Start view.
 
 ### What We still plan to do
 - Integrate the second API to extract subtitles from provided YouTube links.
@@ -24,4 +27,10 @@ Future plans include implementing built-in JavaScript methods to allow users to 
 ## Our project file structure 
 - `src/`
 - `views/`: Contains React components representing different views/pages.
+   - `StartView.jsx`: Component for the initial view.
+   - `OptionsView.jsx`: Component for the options view.
 - `react/`: 
+- `style.css`: CSS file for styling the application.
+- `apiConfig.js`: Configuration file for API settings.
+- `ReactRoot.jsx`: Main component setting up routing.
+- `startPresenter.jsx`: Presenter component for the Start view.
