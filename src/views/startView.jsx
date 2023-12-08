@@ -37,6 +37,7 @@ function StartView(props) {
   }
 
   function searchNowACB() {
+    props.searchNowEvent()
     //Run the API function HERE!!
     window.location.hash = '/options'
   }
