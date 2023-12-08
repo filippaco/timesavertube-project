@@ -27,7 +27,7 @@ function OptionsView() {
 
     createSummary(text)
       .then(response => {
-        setApiResponse(JSON.stringify(response));
+        setApiResponse(JSON.stringify(response.summary));
       })
       .catch(error => {
         console.error('Error:', error);
@@ -65,7 +65,7 @@ function OptionsView() {
             <button className="button" onClick={handleSummaryClick}>
               Summary
             </button>
-            {apiResponse && <div className="apiResponse">API call response: {apiResponse}</div>}
+            {apiResponse && <div className="apiResponse">{apiResponse}</div>}
           </div>
           <div className="lastFlexChild">
             <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">
