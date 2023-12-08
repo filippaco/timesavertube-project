@@ -1,7 +1,7 @@
 # timesavertube
 group 27
 
-## Short description of your project
+## Short description of our project
 
 TimeSaverTube is a tool designed for busy students seeking more efficient learning.
 The application allows users to paste a YouTube link, leveraging an API to extract subtitles and providing raw text. 
@@ -12,6 +12,16 @@ Future plans include implementing built-in JavaScript methods to allow users to 
 
 ### What We Have Done
 - Implemented a user interface for pasting YouTube links.
+- We have setup the basic framework code. 
+- Showing the data from one API call.
+- Utilized a text analysis API to perform summarization. 
 
 ### What We still plan to do
-## Your project file structure (short description/purpose of each file)
+- Integrate the second API to extract subtitles from provided YouTube links.
+- Provide a responsive design for a seamless user experience as possible.
+
+
+## Our project file structure 
+- `src/`
+- `views/`: Contains React components representing different views/pages.
+- `react/`: 
