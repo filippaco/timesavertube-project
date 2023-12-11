@@ -59,7 +59,7 @@ function OptionsView() {
         </p>
       </div>
     
-      <div className='righSide'>
+      <div className='rightSide'>
         <div className="buttonsParent">
           <div className="middleFlexChild">
             <button className="button" onClick={handleSummaryClick}>

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import '/src/style.css';  // Make sure to adjust the path based on your file structure
+import '/src/style.css';  
 import { createSummary } from "../ourSource";
 import timesavertube from './timesavertube.jpeg'
 
@@ -20,7 +20,10 @@ function StartView(props) {
 
   return (
     <div className="searchBar">
-        <img
+      <div className="loginButtonContainer">
+        <button className="loginButton">Log In</button>
+      </div>        
+      <img
         src={timesavertube} 
         className="logo"
         />
@@ -32,7 +35,7 @@ function StartView(props) {
           value={inputText}
           placeholder="Enter video URL..."
         />
-        <button onClick={searchNowACB} name="Search" type="button">
+        <button className="button" onClick={searchNowACB} >
           Start
         </button>
 
