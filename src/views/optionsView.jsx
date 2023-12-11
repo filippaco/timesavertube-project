@@ -62,18 +62,24 @@ function OptionsView() {
       <div className='rightSide'>
         <div className="buttonsParent">
           <div className="middleFlexChild">
-            <button className="button" onClick={handleSummaryClick}>
+            <div className="summaryButtonContainer">
+              <button className="button" onClick={handleSummaryClick}>
               Summary
             </button>
+            </div>
             {apiResponse && <div className="apiResponse">{apiResponse}</div>}
           </div>
           <div className="lastFlexChild">
+          <div className="newButtonContainer">
             <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">
               New
             </button>
+            </div>
+            <div className="saveButtonContainer">
             <button className="button">
               Save
             </button>
+            </div>
           </div>
         </div>
       </div>

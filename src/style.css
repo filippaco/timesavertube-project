@@ -24,7 +24,7 @@
   } 
 
 
-  .sidebar {
+ /* .sidebar {
     display: flex;
     flex-direction: column;
     min-width: 300px;
@@ -32,7 +32,7 @@
     height: 100vh;
     padding: 20px;
     border-style: solid;
-  }
+  }*/
   
   .mainContent {
     display: flex;
@@ -55,13 +55,6 @@
     cursor: pointer;
   }
 
-  .dishItem {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    width: 200px;
-    max-height: 200px;
-    margin-bottom: 10px;
-  }
 
   .layoutFlex {
     display: flex;
@@ -130,7 +123,8 @@
     top: 30;
     right: 30px;
   }
-  
+
+
   .loginButton {
     background-color: #75c8ae;
     color: white;
@@ -145,6 +139,24 @@
     background-color: #afc4be;
   }
   
+
+  .summaryButtonContainer {
+    position: absolute;
+    top: 40%;
+    right: 30%; 
+  }
+  
+  .newButtonContainer {
+    position: absolute;
+    top: 50%;
+    right: 29%; 
+  }
+
+  .saveButtonContainer {
+    position: absolute;
+    top: 60%;
+    right: 30%; 
+  }
 
   .searchBar {
     /* Centers the search field and button */
