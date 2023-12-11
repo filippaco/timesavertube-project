@@ -127,7 +127,7 @@
 
   .loginButton {
     background-color: #75c8ae;
-    color: white;
+    color: f5f5f5;
     border: 2px solid #5a3d2b;
     border-radius: 5px;
     padding: 10px;
@@ -171,7 +171,7 @@
   .Bar {
     height: 30px;
     width: 500px; 
-    background-color: #ffffff; /* Set a background color */
+    background-color: #f5f5f5; /* Set a background color */
     border: 2px solid #5a3d2b;
     border-radius: 5px; /* Add rounded corners */
     margin-bottom: 30px;
