@@ -126,6 +126,7 @@
     align-items: center;
     justify-content: center;
     height: 100vh;
+    
   }
 
   .Bar {
@@ -140,7 +141,7 @@
   button {
     /* Add your custom styles here */
     padding: 10px 20px; /* Adjust padding as needed */
-    background-color: #28C898; /* Set a background color */
+    background-color: #75c8ae; /* Set a background color */
     color: #fff; /* Set text color */
     border: 2px solid #000000;
     border-radius: 5px; /* Add rounded corners */
@@ -165,4 +166,7 @@
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
   }
+
 }
+
+
