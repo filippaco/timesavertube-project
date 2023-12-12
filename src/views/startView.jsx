@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import '/src/style.css';  
 import { createSummary } from "../ourSource";
-import timesavertube from './newlogo.jpeg'
+import timesavertube from './logo-modified.jpeg'
 
 function StartView(props) {
   const [inputText, setInputText] = useState("");
@@ -23,11 +23,11 @@ function StartView(props) {
       <div className="loginButtonContainer">
         <button className="loginButton">Log In</button>
       </div>        
-      <img
-        src={timesavertube} 
-        className="logo"
-        />
-        <h1 className="title">TimeSaverTube</h1>
+    <img
+      src={timesavertube} 
+      className="logo"
+      />
+       
       
         <input
           className="Bar"

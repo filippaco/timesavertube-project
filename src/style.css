@@ -98,7 +98,7 @@
   .button {
     background-color: #75c8ae; /* Green background */
     color: white; /* White text */
-    width: 150px; /* Fixed width */
+    width: 200px; /* Fixed width */
     border: 2px solid #5a3d2b;
     border-radius: 5px; /* Add rounded corners */
     padding: 10px; /* Padding inside the buttons */
@@ -163,14 +163,14 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: start;
     height: 100vh;
     
   }
 
   .Bar {
-    height: 30px;
-    width: 500px; 
+    height: 45px;
+    width: 600px; 
     background-color: #f5f5f5; /* Set a background color */
     border: 2px solid #5a3d2b;
     border-radius: 5px; /* Add rounded corners */
@@ -188,9 +188,11 @@
   .logo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
     height: auto;
-    width: 150px;
+    width: 350px;
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
+    margin-top: 30px
+    
   }
 
 
