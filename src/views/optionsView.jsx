@@ -1,6 +1,8 @@
 import "/src/style.css"; // Ensure this path is correct and the file contains necessary styles
 import { createSummary } from '../ourSource'; // Adjust the path as needed
 import React, { useState } from 'react';
+import timesavertube from '/src/logo-modified.jpeg'
+
 function OptionsView() {
   const [apiResponse, setApiResponse] = useState('');
 
@@ -37,6 +39,10 @@ function OptionsView() {
   return (
     <div className='layoutFlex'>
       <div className='leftSide'>
+        <img
+        src={timesavertube} 
+        className="smallLogo"
+        />
         <h1>Cutest Cat Video Of All Time!!!!!</h1>  
         <p>[Soft piano music playing]
         [Giggles] "Look at this little furball!"

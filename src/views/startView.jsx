@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import '/src/style.css';  
 import { createSummary } from "../ourSource";
-import timesavertube from './logo-modified.jpeg'
+import timesavertube from '/src/logo-modified.jpeg'
 
 function StartView(props) {
   const [inputText, setInputText] = useState("");
@@ -38,18 +38,8 @@ function StartView(props) {
         <button className="button" onClick={searchNowACB} >
           Start
         </button>
-
-  
     
       {/*Progress Bar, lägg till if sats för när den nått 100? */}
-    
-      {/*true && (
-        <progress
-          value={props.progress || 0}
-          max="100"
-          style={{ width: '100%' }}
-        ></progress>
-      )*/}
       
     </div>
     
