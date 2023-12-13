@@ -1,15 +1,13 @@
 import { initializeApp } from "firebase/app";
 import { getDatabase, ref, get, set} from "/src/teacherFirebase.js";
 
-// Add relevant imports here 
 import firebaseConfig from "/src/firebaseConfig.js";
 import { getMenuDetails } from "./dishSource";
 
-// Initialise firebase app, database, ref
 const app= initializeApp(firebaseConfig)
 const db= getDatabase(app)
 
-const PATH="dinnerModel44";
+const PATH="group27";
 const rf = ref(db, PATH)
 
 //set(ref(db, PATH+"/test"), "dummy");

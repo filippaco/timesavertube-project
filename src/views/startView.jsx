@@ -19,10 +19,7 @@ function StartView(props) {
   
 
   return (
-    <div className="searchBar">
-      <div className="loginButtonContainer">
-        <button className="loginButton">Log In</button>
-      </div>        
+    <div className="searchBar">      
     <img
       src={timesavertube} 
       className="logo"

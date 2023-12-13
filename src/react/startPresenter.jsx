@@ -20,13 +20,20 @@ observer(
         props.model.doSearch(props.model.searchParams);
     }
 
+    function renderLoginACB(){
+        return <LoginView/>
+    }
     
     // render search component
     return (
+        <div>
           <StartView
             text={props.model.searchParams.query}
             searchTextEvent={handleTextChangeACB}
             searchNowEvent={handleSearchNowACB}
           />
+            
+          {renderLoginACB} 
+          </div>
       );
 });
