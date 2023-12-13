@@ -196,11 +196,14 @@
 
   .smallLogo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-    height: 50;
-    width: 50px;
+    height: 100px;
+    width: 100px;
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
-    margin-top: 30px
+    margin-top: 30px;
+    position: absolute;
+    top: 10px;
+    left: 30px ;
   }
 
   body {
