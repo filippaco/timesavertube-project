@@ -65,8 +65,9 @@
   
 
   .leftSide {
-    flex:0.8;
+    
     max-width: 30%;
+    max-height : 50%
   }
   .rightSide {
     flex:0.8;

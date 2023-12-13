@@ -37,12 +37,15 @@ function OptionsView() {
       });
   };
   return (
+    
     <div className='layoutFlex'>
-      <div className='leftSide'>
-        <img
+           <img
         src={timesavertube} 
         className="smallLogo"
         />
+  
+      <div className='leftSide'>
+       
         <h1>Cutest Cat Video Of All Time!!!!!</h1>  
         <p>[Soft piano music playing]
         [Giggles] "Look at this little furball!"
