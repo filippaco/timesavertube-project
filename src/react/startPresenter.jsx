@@ -1,4 +1,5 @@
 import StartView from "../views/startView.jsx"
+import LoginView from "../views/loginView.jsx";
 import { observer } from "mobx-react-lite";
 
 
@@ -20,9 +21,7 @@ observer(
         props.model.doSearch(props.model.searchParams);
     }
 
-    function renderLoginACB(){
-        return <LoginView/>
-    }
+
     
     // render search component
     return (
@@ -33,7 +32,7 @@ observer(
             searchNowEvent={handleSearchNowACB}
           />
             
-          {renderLoginACB} 
+          <LoginView/> 
           </div>
       );
 });

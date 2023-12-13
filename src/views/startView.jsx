@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import '/src/style.css';  
 import { createSummary } from "../ourSource";
-import timesavertube from '/src/logo-modified.jpeg'
+import timesavertube from '/src/logo.png'
 
 function StartView(props) {
   const [inputText, setInputText] = useState("");

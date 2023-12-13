@@ -188,7 +188,7 @@
   .logo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
     height: auto;
-    width: 350px;
+    width: 500px;
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
     margin-top: 30px
@@ -197,7 +197,7 @@
   .smallLogo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
     height: 100px;
-    width: 100px;
+    width: auto;
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
     margin-top: 30px;

@@ -1,7 +1,7 @@
 import "/src/style.css"; // Ensure this path is correct and the file contains necessary styles
 import { createSummary } from '../ourSource'; // Adjust the path as needed
 import React, { useState } from 'react';
-import timesavertube from '/src/logo-modified.jpeg'
+import timesavertube from '/src/logo.png'
 
 function OptionsView() {
   const [apiResponse, setApiResponse] = useState('');

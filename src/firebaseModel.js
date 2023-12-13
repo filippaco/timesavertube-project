@@ -2,7 +2,6 @@ import { initializeApp } from "firebase/app";
 import { getDatabase, ref, get, set} from "/src/teacherFirebase.js";
 
 import firebaseConfig from "/src/firebaseConfig.js";
-import { getMenuDetails } from "./dishSource";
 
 const app= initializeApp(firebaseConfig)
 const db= getDatabase(app)
