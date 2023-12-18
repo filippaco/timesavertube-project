@@ -1,12 +1,10 @@
 import React, { useState } from 'react';
 import OptionsView from "../views/optionsView.jsx"
 import SearchBarView from "../views/searchBarView.jsx"
-
+import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
 
-import TextView from "../views/textView.jsx"
-import SearchBarView from "../views/searchBarView.jsx"
-import { observer } from 'mobx-react-lite';
+
 
 
 
@@ -39,10 +37,5 @@ observer(
         onSummaryClick={setSummaryACB}
         />
         </div>)
-<<<<<<< HEAD
     });
     
-=======
-    }
-    
->>>>>>> b73f9efe76939434a9151c48b517870abe077f7e
