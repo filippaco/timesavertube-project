@@ -7,6 +7,7 @@ export default {
   textInput: {},
 
   setTextSummary(text) {
+    //just nu skickar den bara en promise, men måste få ut själva summary
     this.textInput.text = createSummary(text);
     //testing
     console.log(this.textInput.text)
