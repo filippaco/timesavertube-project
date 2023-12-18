@@ -18,45 +18,32 @@
 }
 
 @media screen and (min-width: 768px){
-.horizontalFlexParent{ 
-  display:flex;  
-  height:100vh;
-} 
+  .horizontalFlexParent{ 
+    display:flex;  
+    height:100vh;
+  } 
 
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+    height:100%;
+  }
 
-/* .sidebar {
-  display: flex;
-  flex-direction: column;
-  min-width: 300px;
-  max-width: 300px;
-  height: 100vh;
-  padding: 20px;
-  border-style: solid;
-}*/
-
-.mainContent {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: 20px;
-  height:100%;
-}
-
-.searchResultsBody {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
+  .searchResultsBody {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 
   .layoutFlex {
     display: flex;
     justify-content: center; /* Aligns items on the main axis (horizontal by default) */
     align-items: center; /* Aligns items on the cross axis (vertical by default) */
-    height: 100vh; /* Sets the height of the container to fill the viewport */
+    height: 10vh; /* Sets the height of the container to fill the viewport */
   }
   
-
   .leftSide {
     
     max-width: 30%;
@@ -65,29 +52,21 @@
   .rightSide {
     flex:0.8;
   }
-  .topFlexChild {
+  .summaryButton {
     flex: 0.8;    
   }
-  .middleFlexChild {
+  .newButton {
     flex: 0.8;
-    margin-top: 3%;    
+    margin-top: 40%;
   }
-  .lastFlexChild {
+  .saveButton {
     flex: 0.8;
-    margin-top: 200px;    
   }
   .buttonsParent {
     display: flex;
     flex-direction: column;
     height: 100%; /* Full height to push content to the bottom */
   }
-  
-  .topFlexChild, .middleFlexChild, .lastFlexChild {
-    flex: none; /* Prevents flex-grow and flex-shrink */
-    align-items: center; /* Center the button horizontally */
-    justify-content: center; /* Center the button vertically */
-  }
-  
   
   .button {
     background-color: #75c8ae; /* Green background */
@@ -244,8 +223,6 @@
 
   }
 
-
-
   .Bar {
     height: 45px;
     width: 600px; 
@@ -308,41 +285,29 @@
   display: flex;
   justify-content: center; /* Aligns items on the main axis (horizontal by default) */
   align-items: center; /* Aligns items on the cross axis (vertical by default) */
-  height: 100vh; /* Sets the height of the container to fill the viewport */
+  height: 10vh; /* Sets the height of the container to fill the viewport */
 }
 
-
-.leftSide {
-  
-  max-width: 30%;
-  max-height : 50%
-}
 .rightSide {
   flex:0.8;
 }
-.topFlexChild {
+.summaryButton {
+  margin-top: 50%;
   flex: 0.8;    
 }
-.middleFlexChild {
+.newButton {
   flex: 0.8;
-  margin-top: 3%;    
+  margin-top: 40%;
+
 }
-.lastFlexChild {
+.saveButton {
   flex: 0.8;
-  margin-top: 200px;    
 }
 .buttonsParent {
   display: flex;
   flex-direction: column;
   height: 100%; /* Full height to push content to the bottom */
 }
-
-.topFlexChild, .middleFlexChild, .lastFlexChild {
-  flex: none; /* Prevents flex-grow and flex-shrink */
-  align-items: center; /* Center the button horizontally */
-  justify-content: center; /* Center the button vertically */
-}
-
 
 .button {
   background-color: #75c8ae; /* Green background */
@@ -359,13 +324,6 @@
 button:hover {
   background-color: #afc4be; /* Change background color on hover */
 }
-
-
-.marginButton {
-  margin-right: 10px; /* Replace with the desired margin */
-  margin-bottom: 20px; /* Add some space below the button */
-}
-
 
 .loginButtonContainer {
   position: absolute;
@@ -386,25 +344,6 @@ button:hover {
 
 .loginButton:hover {
   background-color: #afc4be;
-}
-
-
-.summaryButtonContainer {
-  position: absolute;
-  top: 40%;
-  right: 30%; 
-}
-
-.newButtonContainer {
-  position: absolute;
-  top: 50%;
-  right: 29%; 
-}
-
-.saveButtonContainer {
-  position: absolute;
-  top: 60%;
-  right: 30%; 
 }
 
 .searchBar {
@@ -498,8 +437,6 @@ span:nth-child(3){
 background-color: #5a3d2b;
 
 }
-
-
 
 .Bar {
   height: 45px;
