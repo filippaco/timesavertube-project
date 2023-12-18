@@ -1,61 +1,50 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import '/src/style.css';  
-import { createSummary } from "../textSource";
-import timesavertube from '/src/logo.png'
+import timesavertube from '/src/logo.png';
 
 function StartView(props) {
+  // State to hold the input value
+  const [inputValue, setInputValue] = useState(props.text || '');
 
   function handleInputChangeACB(e) {
+    // Update the state to the new input value
+    setInputValue(e.target.value);
     props.searchTextEvent(e.target.value);
   }
 
   function searchNowACB() {
-    //Run the API function HERE (?)
-
+    // Run the API function HERE (?)
     window.location.hash = '/options';
   }
-  
 
   return (
     <div className="searchBar"> 
-      <div className ="text-slide">
-        <div className = "text-wrap">
-          <div className = "text">
+      <div className="text-slide">
+        <div className="text-wrap">
+          <div className="text">
             <span>UNLOCK the power of efficient learning</span>
             <span>USE TimeSaverTube today</span>
-            <span> MAKE every study session count!</span>
-
-
+            <span>MAKE every study session count!</span>
           </div>
         </div>
-
-
       </div>
-    
-
-
-        
-    <img
-      src={timesavertube} 
-      className="logo"
+      
+      <img src={timesavertube} className="logo" alt="TimeSaverTube Logo" />
+      
+      <input
+        className="Bar"
+        onChange={handleInputChangeACB}
+        value={inputValue}
+        placeholder="Enter video URL..."
       />
-       
       
-        <input
-          className="Bar"
-          onChange={handleInputChangeACB}
-          value={props.text || ''}
-          placeholder="Enter video URL..."
-        />
-
-        <button className="button" onClick={searchNowACB} >
-          Start
-        </button>
-    
-      {/*Progress Bar, lägg till if sats för när den nått 100? */}
+      {/* Now, magically the button is disabled if inputValue is empty */}
+      <button className="button" onClick={searchNowACB} disabled={!inputValue.trim()}>
+        Start
+      </button>
       
+      {/* Progress Bar, add an if-statement when it reaches 100? */}
     </div>
-    
   );
 }
 
