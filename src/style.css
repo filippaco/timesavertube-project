@@ -299,15 +299,18 @@
 }
 .summaryButton {
   margin-top: 50%;
+  margin-bottom: 50%;
   flex: 0.8;    
 }
 .newButton {
   flex: 0.8;
-  margin-top: 40%;
+  margin-top: 50%;
 
 }
 .saveButton {
   flex: 0.8;
+  margin-top: 50%;
+
 }
 .buttonsParent {
   display: flex;
