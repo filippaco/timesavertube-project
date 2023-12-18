@@ -1,14 +1,20 @@
 import OptionsView from "../views/optionsView.jsx"
+import { observer } from "mobx-react-lite";
+
 import TextView from "../views/textView.jsx"
 
 
-export default function Options(props){
+
+export default 
+observer(
+    function Options(props){
         // Some function for conditional rendering ?
 
         // event handlers ?
 
 
-        return <OptionsView 
+        return 
+        <OptionsView 
 
         />;
-    }
+    });

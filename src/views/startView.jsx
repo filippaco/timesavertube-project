@@ -42,7 +42,6 @@ function StartView(props) {
       className="logo"
       />
        
-      
         <input
           className="Bar"
           onChange={handleInputChangeACB}
