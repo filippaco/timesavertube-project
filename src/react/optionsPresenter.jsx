@@ -13,8 +13,9 @@ observer(
         // event handlers ?
 
 
-        return 
-        <OptionsView 
-
-        />;
+        return (
+            <div>
+                <OptionsView/>;
+                </div>
+        )
     });

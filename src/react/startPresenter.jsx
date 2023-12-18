@@ -8,7 +8,9 @@ observer(
     function Start(props){
 
     // function for conditional rendering?
-
+    function renderSearchView(){
+        
+    }
     
     //event handlers here (handle text changes, handle search initiation)
 
