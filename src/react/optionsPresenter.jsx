@@ -1,15 +1,31 @@
 import OptionsView from "../views/optionsView.jsx"
 import TextView from "../views/textView.jsx"
+import SearchBarView from "../views/searchBarView.jsx"
+import { observer } from 'mobx-react-lite';
 
 
-export default function Options(props){
+
+export default 
+observer(
+    function Options(props){
     //tänker att knappen ska kalla på setTextSummary som finns i textModel, o att det då ändrar texten som displayas i textview?
     function setSummaryACB(text){
         return props.model.setTextSummary(text)
       }
 
+      
+    function handleTextChangeACB(value) {
+        props.model.setTextBody(value);
+    }
+
+
         return (
             <div>
+        <SearchBarView
+        text={props.model.textInput?.text || ''} 
+        searchTextEvent={handleTextChangeACB}
+        />
+
         <TextView
         textBody={props.model.textInput.text}
         />
@@ -18,5 +34,5 @@ export default function Options(props){
         onSummaryClick={setSummaryACB}
         />
         </div>)
-    }
+    });
     

@@ -17,7 +17,6 @@ function SearchBarView(props) {
 
     return(
         <div className="smallSearchBar">
-        <img src={timesavertube} className="logo" />
   
         <div className="searchBarContent">
           <input
