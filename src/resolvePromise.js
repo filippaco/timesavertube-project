@@ -1,4 +1,5 @@
-export default function resolvePromise(prms, promiseState) {
+export default 
+  function resolvePromise(prms, promiseState) {
   if (prms === null) { 
     return;
   }

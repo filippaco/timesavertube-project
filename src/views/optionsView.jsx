@@ -16,18 +16,17 @@ function OptionsView(props) {
               <div className="sentimentButton">   {/*middleFlexChild */}         
                     <button className="button">Sentiment analysis</button>
               </div>
-
-              {/*
-              <div className="newButton"> 
-                    <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">New</button>
-              </div>
-              */}
+              
                         
               <div className="saveButton">   {/*lastFlexChild */}         
                     <button className="button">Save</button>
               </div>
 
+              <div className="newButton"> 
+                    <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">Back</button>
+              </div>
 
+              
           </div>
       </div>
   );

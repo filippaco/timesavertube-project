@@ -9,7 +9,19 @@ observer(
 
     // function for conditional rendering?
     function renderSearchView(){
-        
+        if (!props.model.searchResultsPromiseState.promise) {
+            return <div>No data</div>;
+          } else if (!props.model.searchResultsPromiseState.data && !props.model.searchResultsPromiseState.error) {
+            return <img src = "https://brfenergi.se/iprog/loading.gif" ></img>;
+          } else if (!props.model.searchResultsPromiseState.data && props.model.searchResultsPromiseState.error) {
+            console.log(props.model.searchResultsPromiseState.error);
+            return <div>{props.model.searchResultsPromiseState.error}</div>;
+          } else {
+            return (
+              <OptionsView
+              />
+            );
+          }
     }
     
     //event handlers here (handle text changes, handle search initiation)
@@ -28,7 +40,7 @@ observer(
             text={props.model.textInput?.text || ''} 
             searchTextEvent={handleTextChangeACB}
           />
-            
+          {renderSearchView()}
           <LoginView/> 
           </div>
       );
