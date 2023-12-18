@@ -19,7 +19,24 @@ function StartView(props) {
   
 
   return (
-    <div className="searchBar">      
+    <div className="searchBar"> 
+      <div className ="text-slide">
+        <div className = "text-wrap">
+          <div className = "text">
+            <span>UNLOCK the power of efficient learning</span>
+            <span>USE TimeSaverTube today</span>
+            <span> MAKE every study session count!</span>
+
+
+          </div>
+        </div>
+
+
+      </div>
+    
+
+
+        
     <img
       src={timesavertube} 
       className="logo"
@@ -31,6 +48,7 @@ function StartView(props) {
           value={inputText}
           placeholder="Enter video URL..."
         />
+
         <button className="button" onClick={searchNowACB} >
           Start
         </button>
