@@ -108,10 +108,10 @@
     transition: background-color 0.3s;
   }
   
+  
   .loginButton:hover {
     background-color: #afc4be;
   }
-  
 
   .summaryButtonContainer {
     position: absolute;
@@ -251,6 +251,7 @@
     margin-top: 30px
   }
 
+
   .smallLogo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
     height: 100px;
@@ -262,6 +263,7 @@
     top: 10px;
     left: 30px ;
   }
+
 
   body {
     background-color: #f2d8b3; /* sets the websites background color */
@@ -328,26 +330,6 @@ button:hover {
   background-color: #afc4be; /* Change background color on hover */
 }
 
-.loginButtonContainer {
-  position: absolute;
-  top: 30;
-  right: 30px;
-}
-
-
-.loginButton {
-  background-color: #75c8ae;
-  color: f5f5f5;
-  border: 2px solid #5a3d2b;
-  border-radius: 5px;
-  padding: 10px;
-  cursor: pointer;
-  transition: background-color 0.3s;
-}
-
-.loginButton:hover {
-  background-color: #afc4be;
-}
 
 .searchBar {
   /* Centers the search field and button */
@@ -456,29 +438,4 @@ background-color: #5a3d2b;
   color: #5a3d2b;
   font-family: monospace;
   margin-bottom: 60px; /* Space between the title and input field */
-}
-
-.logo {
-  max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-  height: auto;
-  width: 500px;
-  margin-bottom: 20px; /* Add space between the logo and the title */
-  border-radius: 5px; /* Add rounded corners */
-  margin-top: 30px
-}
-
-.smallLogo {
-  max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-  height: 100px;
-  width: auto;
-  margin-bottom: 20px; /* Add space between the logo and the title */
-  border-radius: 5px; /* Add rounded corners */
-  margin-top: 30px;
-  position: absolute;
-  top: 10px;
-  left: 30px ;
-}
-
-body {
-  background-color: #f2d8b3; /* sets the websites background color */
 }
