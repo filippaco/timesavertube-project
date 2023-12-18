@@ -10,7 +10,7 @@ function StartView(props) {
   }
 
   function searchNowACB() {
-    //Run the API function HERE!!
+    //Run the API function HERE (?)
 
     window.location.hash = '/options';
   }
@@ -40,6 +40,7 @@ function StartView(props) {
       className="logo"
       />
        
+      
         <input
           className="Bar"
           onChange={handleInputChangeACB}
