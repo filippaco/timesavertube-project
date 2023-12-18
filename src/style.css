@@ -140,7 +140,9 @@
     height: 100vh;
     
   }
-
+  .startButton {
+    margin-left: 5px;
+  }
   .text-slide {
     text-align: center;
 
@@ -272,6 +274,7 @@
     left: 0;
     width: 100%;
     padding: 10px; /* Adjust padding as needed */
+    justify-content: center;
   }
 
   .searchBarContent {

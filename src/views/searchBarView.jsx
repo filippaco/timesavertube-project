@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import '/src/style.css';  
-import timesavertube from '/src/logo.png'
 
 
 function SearchBarView(props) {
@@ -13,22 +12,17 @@ function SearchBarView(props) {
   
     function searchNowACB() {
       //Run the API function HERE!!
-      }
+    }
 
     return(
         <div className="smallSearchBar">
-  
-        <div className="searchBarContent">
-          <input
-            className="Bar"
-            onChange={handleInputChangeACB}
-            value={inputText}
-            placeholder="Enter video URL..."
-          />
-          <button className="button" onClick={searchNowACB}>
-            Start
-          </button>
-        </div>
+          <div className="searchBarContent">
+            <input className="Bar" onChange={handleInputChangeACB} value={inputText} placeholder="Enter video URL..."/>
+          </div>
+          
+          <div className="startButton">
+              <button className="button" onClick={searchNowACB}>Start</button>
+          </div>
       </div>
     );
   }
