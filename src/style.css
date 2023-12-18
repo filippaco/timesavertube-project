@@ -1,215 +1,297 @@
 /* A debug class, used to separate components graphically during development */
 
 .debug {
-    border-style:solid;
-    
+  border-style:solid;
+  
 }  
 
 .right {
-    text-align:right;
+  text-align:right;
 }
 
 .left {
-    text-align:left;
+  text-align:left;
 }
 
 .center {
-    text-align:center;
+  text-align:center;
 }
 
 @media screen and (min-width: 768px){
 .horizontalFlexParent{ 
-    display:flex;  
-    height:100vh;
-  } 
+  display:flex;  
+  height:100vh;
+} 
 
 
- /* .sidebar {
-    display: flex;
-    flex-direction: column;
-    min-width: 300px;
-    max-width: 300px;
-    height: 100vh;
-    padding: 20px;
-    border-style: solid;
-  }*/
-  
-  .mainContent {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 20px;
-    height:100%;
-  }
+/* .sidebar {
+  display: flex;
+  flex-direction: column;
+  min-width: 300px;
+  max-width: 300px;
+  height: 100vh;
+  padding: 20px;
+  border-style: solid;
+}*/
 
-  .searchResultsBody {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  height:100%;
+}
 
-  .searchResults {
-    display: grid;
-    padding: 10px; 
-    text-align: center; 
-    cursor: pointer;
-  }
+.searchResultsBody {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
 
-
-  .layoutFlex {
-    display: flex;
-    justify-content: center; /* Aligns items on the main axis (horizontal by default) */
-    align-items: center; /* Aligns items on the cross axis (vertical by default) */
-    height: 100vh; /* Sets the height of the container to fill the viewport */
-  }
-  
-
-  .leftSide {
-    
-    max-width: 30%;
-    max-height : 50%
-  }
-  .rightSide {
-    flex:0.8;
-  }
-  .topFlexChild {
-    flex: 0.8;    
-  }
-  .middleFlexChild {
-    flex: 0.8;
-    margin-top: 3%;    
-  }
-  .lastFlexChild {
-    flex: 0.8;
-    margin-top: 200px;    
-  }
-  .buttonsParent {
-    display: flex;
-    flex-direction: column;
-    height: 100%; /* Full height to push content to the bottom */
-  }
-  
-  .topFlexChild, .middleFlexChild, .lastFlexChild {
-    flex: none; /* Prevents flex-grow and flex-shrink */
-    align-items: center; /* Center the button horizontally */
-    justify-content: center; /* Center the button vertically */
-  }
-  
-  
-  .button {
-    background-color: #75c8ae; /* Green background */
-    color: white; /* White text */
-    width: 200px; /* Fixed width */
-    border: 2px solid #5a3d2b;
-    border-radius: 5px; /* Add rounded corners */
-    padding: 10px; /* Padding inside the buttons */
-    margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
-    cursor: pointer; /* Pointer cursor on hover */
-    transition: background-color 0.3s; /* Add a smooth transition for hover effect */
-  }
-
-  button:hover {
-    background-color: #afc4be; /* Change background color on hover */
-  }
-
-
-  .marginButton {
-    margin-right: 10px; /* Replace with the desired margin */
-    margin-bottom: 20px; /* Add some space below the button */
-  }
-
-
-  .loginButtonContainer {
-    position: absolute;
-    top: 30;
-    right: 30px;
-  }
-
-
-  .loginButton {
-    background-color: #75c8ae;
-    color: f5f5f5;
-    border: 2px solid #5a3d2b;
-    border-radius: 5px;
-    padding: 10px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-  }
-  
-  .loginButton:hover {
-    background-color: #afc4be;
-  }
-  
-
-  .summaryButtonContainer {
-    position: absolute;
-    top: 40%;
-    right: 30%; 
-  }
-  
-  .newButtonContainer {
-    position: absolute;
-    top: 50%;
-    right: 29%; 
-  }
-
-  .saveButtonContainer {
-    position: absolute;
-    top: 60%;
-    right: 30%; 
-  }
-
-  .searchBar {
-    /* Centers the search field and button */
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: start;
-    height: 100vh;
-    
-  }
-
-  .Bar {
-    height: 45px;
-    width: 600px; 
-    background-color: #f5f5f5; /* Set a background color */
-    border: 2px solid #5a3d2b;
-    border-radius: 5px; /* Add rounded corners */
-    margin-bottom: 30px;
-  }
-
-
-  .title {
-    font-size: 48px; 
-    color: #5a3d2b;
-    font-family: monospace;
-    margin-bottom: 60px; /* Space between the title and input field */
-  }
-
-  .logo {
-    max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-    height: auto;
-    width: 500px;
-    margin-bottom: 20px; /* Add space between the logo and the title */
-    border-radius: 5px; /* Add rounded corners */
-    margin-top: 30px
-  }
-
-  .smallLogo {
-    max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-    height: 100px;
-    width: auto;
-    margin-bottom: 20px; /* Add space between the logo and the title */
-    border-radius: 5px; /* Add rounded corners */
-    margin-top: 30px;
-    position: absolute;
-    top: 10px;
-    left: 30px ;
-  }
-
-  body {
-    background-color: #f2d8b3; /* sets the websites background color */
-  }
+.searchResults {
+  display: grid;
+  padding: 10px; 
+  text-align: center; 
+  cursor: pointer;
 }
 
 
+.layoutFlex {
+  display: flex;
+  justify-content: center; /* Aligns items on the main axis (horizontal by default) */
+  align-items: center; /* Aligns items on the cross axis (vertical by default) */
+  height: 100vh; /* Sets the height of the container to fill the viewport */
+}
+
+
+.leftSide {
+  
+  max-width: 30%;
+  max-height : 50%
+}
+.rightSide {
+  flex:0.8;
+}
+.topFlexChild {
+  flex: 0.8;    
+}
+.middleFlexChild {
+  flex: 0.8;
+  margin-top: 3%;    
+}
+.lastFlexChild {
+  flex: 0.8;
+  margin-top: 200px;    
+}
+.buttonsParent {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Full height to push content to the bottom */
+}
+
+.topFlexChild, .middleFlexChild, .lastFlexChild {
+  flex: none; /* Prevents flex-grow and flex-shrink */
+  align-items: center; /* Center the button horizontally */
+  justify-content: center; /* Center the button vertically */
+}
+
+
+.button {
+  background-color: #75c8ae; /* Green background */
+  color: white; /* White text */
+  width: 200px; /* Fixed width */
+  border: 2px solid #5a3d2b;
+  border-radius: 5px; /* Add rounded corners */
+  padding: 10px; /* Padding inside the buttons */
+  margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+}
+
+button:hover {
+  background-color: #afc4be; /* Change background color on hover */
+}
+
+
+.marginButton {
+  margin-right: 10px; /* Replace with the desired margin */
+  margin-bottom: 20px; /* Add some space below the button */
+}
+
+
+.loginButtonContainer {
+  position: absolute;
+  top: 30;
+  right: 30px;
+}
+
+
+.loginButton {
+  background-color: #75c8ae;
+  color: f5f5f5;
+  border: 2px solid #5a3d2b;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.loginButton:hover {
+  background-color: #afc4be;
+}
+
+
+.summaryButtonContainer {
+  position: absolute;
+  top: 40%;
+  right: 30%; 
+}
+
+.newButtonContainer {
+  position: absolute;
+  top: 50%;
+  right: 29%; 
+}
+
+.saveButtonContainer {
+  position: absolute;
+  top: 60%;
+  right: 30%; 
+}
+
+.searchBar {
+  /* Centers the search field and button */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  height: 100vh;
+  
+}
+
+.text-slide {
+  text-align: center;
+
+}
+.text-slide>div{
+  display: inline-block;
+  text-align: left;
+  height : 40px;
+  line-height: 40px;
+  overflow:hidden;
+  font-size: 30px;
+}
+
+.text span {
+  display: block;
+  color: #f5f5f5;
+  padding : 0 10px
+
+}
+
+.text{
+  position: relative;
+  animation: text-animation ease 15s infinite;
+}
+
+@keyframes text-animation {
+  0% {
+    top : 0;
+
+  }
+
+  10% {
+    top: 0;
+  }
+
+  20% {
+    top: -40px;
+  }
+
+  30% {
+    top: -40px
+  } 
+  40% {
+    top: -80px
+  }
+
+  50% {
+    top: -80px
+  }
+  60% {
+    top: -120px
+  }
+  70% {
+    top: -120px
+  }
+  80% {
+    top: -160px
+  }
+  90% {
+    top: -160px
+  }
+  100% {
+    top: 0px
+  }
+  
+
+}
+span:nth-child(1){
+background-color: #5a3d2b;
+
+}
+
+span:nth-child(2){
+background-color: #5a3d2b;
+
+}
+
+span:nth-child(3){
+background-color: #5a3d2b;
+
+}
+
+
+
+.Bar {
+  height: 45px;
+  width: 600px; 
+  background-color: #f5f5f5; /* Set a background color */
+  border: 2px solid #5a3d2b;
+  border-radius: 5px; /* Add rounded corners */
+  margin-bottom: 30px;
+}
+
+
+.title {
+  font-size: 48px; 
+  color: #5a3d2b;
+  font-family: monospace;
+  margin-bottom: 60px; /* Space between the title and input field */
+}
+
+.logo {
+  max-width: 100%; /* Ensure the logo doesn't exceed its original size */
+  height: auto;
+  width: 500px;
+  margin-bottom: 20px; /* Add space between the logo and the title */
+  border-radius: 5px; /* Add rounded corners */
+  margin-top: 30px
+}
+
+.smallLogo {
+  max-width: 100%; /* Ensure the logo doesn't exceed its original size */
+  height: 100px;
+  width: auto;
+  margin-bottom: 20px; /* Add space between the logo and the title */
+  border-radius: 5px; /* Add rounded corners */
+  margin-top: 30px;
+  position: absolute;
+  top: 10px;
+  left: 30px ;
+}
+
+body {
+  background-color: #f2d8b3; /* sets the websites background color */
+}
+}

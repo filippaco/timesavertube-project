@@ -4,7 +4,7 @@ import ReactRoot from "./ReactRoot";
 import { observable, configure, reaction } from "mobx";
 configure({ enforceActions: "never", }); 
 
-import model from "../ourModel";
+import model from "../textModel";
 const reactiveModel= observable(model);
 
 createRoot(document.getElementById('root'))

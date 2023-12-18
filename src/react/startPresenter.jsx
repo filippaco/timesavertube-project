@@ -12,13 +12,9 @@ observer(
     
     //event handlers here (handle text changes, handle search initiation)
 
+    //setTextBody är från textModel
     function handleTextChangeACB(value) {
-        // Call the provided event handler with the new text
-        props.model.setSearchQuery(value);
-    }
-
-    function handleSearchNowACB() {
-        props.model.doSearch(props.model.searchParams);
+        props.model.setTextBody(value);
     }
 
 
@@ -27,9 +23,8 @@ observer(
     return (
         <div>
           <StartView
-            text={props.model.searchParams.query}
+            text={props.model.textInput?.text || ''} 
             searchTextEvent={handleTextChangeACB}
-            searchNowEvent={handleSearchNowACB}
           />
             
           <LoginView/> 

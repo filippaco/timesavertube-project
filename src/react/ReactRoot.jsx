@@ -11,7 +11,7 @@ function makeRouter(model) {
     },
 
     {
-      path: "/options", // Enter this in the browawe to see this file: http://localhost:8080/#/options
+      path: "/options",
       element: <Options model={model} />,
     },
   ]);

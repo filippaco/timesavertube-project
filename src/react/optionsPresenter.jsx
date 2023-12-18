@@ -3,12 +3,20 @@ import TextView from "../views/textView.jsx"
 
 
 export default function Options(props){
-        // Some function for conditional rendering ?
+    //tänker att knappen ska kalla på setTextSummary som finns i textModel, o att det då ändrar texten som displayas i textview?
+    function setSummaryACB(text){
+        return props.model.setTextSummary(text)
+      }
 
-        // event handlers ?
-
-
-        return <OptionsView 
-
-        />;
+        return (
+            <div>
+        <TextView
+        textBody={props.model.textInput.text}
+        />
+        
+        <OptionsView 
+        onSummaryClick={setSummaryACB}
+        />
+        </div>)
     }
+    
