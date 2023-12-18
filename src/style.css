@@ -271,10 +271,11 @@
 
   .smallSearchBar {
     display: flex;
-    position: fixed; /* Fixed position to keep it at the top left */
+    position: absolute; /* Fixed position to keep it at the top left */
     top: 0;
     left: 0;
     width: 100%;
+    margin-top: 30px;
     padding: 10px; /* Adjust padding as needed */
     justify-content: center;
   }
