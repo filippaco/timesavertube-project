@@ -16,23 +16,22 @@ function SearchBarView(props) {
       }
 
     return(
-        <div className="smallSearchBar"> 
-            <img src={timesavertube} className="logo"/>
-            
-            <input
-                className="Bar"
-                onChange={handleInputChangeACB}
-                value={inputText}
-                placeholder="Enter video URL..."
-                />
-
-                <button className="button" onClick={searchNowACB} >
-                Start
-                </button>
+        <div className="smallSearchBar">
+        <img src={timesavertube} className="logo" />
+  
+        <div className="searchBarContent">
+          <input
+            className="Bar"
+            onChange={handleInputChangeACB}
+            value={inputText}
+            placeholder="Enter video URL..."
+          />
+          <button className="button" onClick={searchNowACB}>
+            Start
+          </button>
         </div>
-
-
-    )
-}
+      </div>
+    );
+  }
 
 export default SearchBarView;

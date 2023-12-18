@@ -294,6 +294,20 @@
   body {
     background-color: #f2d8b3; /* sets the websites background color */
   }
+
+  .smallSearchBar {
+    display: flex;
+    position: fixed; /* Fixed position to keep it at the top left */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px; /* Adjust padding as needed */
+  }
+
+  .searchBarContent {
+    display: flex;
+    align-items: center;
+  }
 }
 
 

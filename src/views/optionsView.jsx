@@ -39,10 +39,10 @@ function OptionsView() {
   return (
     
     <div className='layoutFlex'>
-           <img
+           {/*<img
         src={timesavertube} 
         className="smallLogo"
-        />
+  />*/}
   
       <div className='leftSide'>
        
