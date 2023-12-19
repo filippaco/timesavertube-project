@@ -1,29 +1,38 @@
 import React, { useState } from 'react';
-import './style.css';
+import '/src/style.css'; 
 
-function Dropdown({ options }) {
+
+function Dropdown() {
     const [isOpen, setIsOpen] = useState(false);
+    const [isLoggedIn] = useSate(False);
   
     const toggleDropdown = () => {
       setIsOpen(!isOpen);
     };
   
-    return (
-      <div className="dropdown-container">
-        <button onClick={toggleDropdown} className="dropdown-button">
-          Options
-        </button>
-        {isOpen && (
-          <ul className="dropdown-menu">
-            {options.map((option, index) => (
-              <li key={index}>
-                <Link to={option.path}>{option.label}</Link>
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-    );
-  }
+    const options = (
+        <div className="dropdown-menu font-sans text-purple-200">
+          {isLoggedIn ? <a href="#/">Saved</a> : <a href="#/">Home</a>}
+          <a href="#/about">About</a>
+          {/* Logga ut alternativ här */}
+        </div>
+      );
+
+      return (
+        <div className="dropdown-container">
+          <button onClick={toggleDropdown} className="dropdown-button">
+            Options
+          </button>
+          {isOpen && (
+            <div className="dropdown-menu">
+              {/* Use Link from React Router instead of <a> */}
+              <a href={isLoggedIn ? "#/saved" : "#/"}>{isLoggedIn ? "Saved" : "Home"}</a>
+              <a href="#/about">About</a>
+              {/* Add your log out option here */}
+            </div>
+          )}
+        </div>
+      );
+    }
   
   export default Dropdown;
