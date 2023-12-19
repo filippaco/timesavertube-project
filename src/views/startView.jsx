@@ -1,18 +1,22 @@
 import React, { useState } from 'react';
 import '/src/style.css';  
 import timesavertube from '/src/logo.png';
-
+import fetchSubtitles from '/src/youtubeSubtitles';
 
 function StartView(props) {
   // State to hold the input value
+
+  const [inputValue, setInputValue] = useState(props.text || '');
+  const [apiResponse, setApiResponse] = useState('');
 
   function handleInputChangeACB(e) {
     // Update the state to the new input value
     props.searchTextEvent(e.target.value);
   }
 
-  function searchNowACB() {
-    // Run the youtube captions API function HERE (?)
+  async function searchNowACB() {
+    const response = await fetchSubtitles(inputValue);
+    setApiResponse(response);
     window.location.hash = '/options';
   }
   
@@ -32,10 +36,13 @@ function StartView(props) {
         Start
       </button>
 
+      {/* Display the API response */}
+      <div className="apiResponse">
+        {"API RESPONSE HABIBTI" + apiResponse}
+      </div>
+
     </div>
   );
 }
 
 export default StartView;
-
-
