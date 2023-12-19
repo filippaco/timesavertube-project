@@ -4,7 +4,7 @@ import '/src/style.css';
 
 function Dropdown() {
     const [isOpen, setIsOpen] = useState(false);
-    const [isLoggedIn] = useSate(False);
+    const [isLoggedIn] = useState(false);
   
     const toggleDropdown = () => {
       setIsOpen(!isOpen);
