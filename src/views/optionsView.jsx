@@ -1,4 +1,4 @@
-import Dropdown from "../views/menuView";
+import NavigationView from "../views/navigationView";
 
 function OptionsView(props) {
 
@@ -13,7 +13,7 @@ function OptionsView(props) {
           <div className="buttonsParent">
             <div className="dropdownButton">
             {/* Pass isLoggedIn as a prop to the Dropdown component */}
-            <Dropdown options={props.options} isLoggedIn={props.isLoggedIn} />
+            <NavigationView options={props.options} isLoggedIn={props.isLoggedIn} />
           </div>
               <div className="summaryButton"> {/*topFlexChild */} 
                     <button className="button" onClick={summaryClickACB}>Summary</button>

@@ -1,11 +1,8 @@
 import React, { useState } from 'react';
 import OptionsView from "../views/optionsView.jsx"
-import SearchBarView from "../views/searchBarView.jsx"
 import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
-
-
-
+import NavigationView from '../views/navigationView.jsx';
 
 
 export default 
@@ -24,7 +21,7 @@ observer(
 
         return (
             <div>
-        <SearchBarView
+        <NavigationView
         text={props.model.textInput?.text || ''} 
         searchTextEvent={handleTextChangeACB}
         />
