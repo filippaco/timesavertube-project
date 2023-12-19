@@ -43,34 +43,68 @@
     align-items: center; /* Aligns items on the cross axis (vertical by default) */
     height: 10vh; /* Sets the height of the container to fill the viewport */
   }
+
   
-  .leftSide {
-    
+  .leftSide { 
     max-width: 30%;
     max-height : 50%
   }
+
   .rightSide {
     flex:0.8;
   }
+
+
   .summaryButton {
+    margin-top: 50%;
+    margin-bottom: 50%;
     flex: 0.8;    
   }
+  
+  .summaryButtonContainer {
+    position: absolute;
+    top: 40%;
+    right: 30%; 
+  }
+
+
   .newButton {
     flex: 0.8;
-    margin-top: 40%;
+    margin-top: 50%;
   }
+  
+  .newButtonContainer {
+    position: absolute;
+    top: 50%;
+    right: 29%; 
+  }
+
   .saveButton {
     flex: 0.8;
+    margin-top: 50%;
   }
+
+  .saveButtonContainer {
+    position: absolute;
+    top: 60%;
+    right: 30%; 
+  }
+  
+
   .buttonsParent {
     display: flex;
     flex-direction: column;
     height: 100%; /* Full height to push content to the bottom */
   }
   
+
   .button {
     background-color: #75c8ae; /* Green background */
     color: #f5f5f5; /* White text */
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; /* Adjust the font size as needed */
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
     width: 200px; /* Fixed width */
     border: 2px solid #5a3d2b;
     border-radius: 5px; /* Add rounded corners */
@@ -113,23 +147,6 @@
     background-color: #afc4be;
   }
 
-  .summaryButtonContainer {
-    position: absolute;
-    top: 40%;
-    right: 30%; 
-  }
-  
-  .newButtonContainer {
-    position: absolute;
-    top: 50%;
-    right: 29%; 
-  }
-
-  .saveButtonContainer {
-    position: absolute;
-    top: 60%;
-    right: 30%; 
-  }
 
   .searchBar {
     /* Centers the search field and button */
@@ -138,10 +155,6 @@
     align-items: center;
     justify-content: start;
     height: 100vh;
-    
-  }
-  .startButton {
-    margin-left: 5px;
   }
 
   .info {
@@ -149,20 +162,6 @@
     margin-bottom: 30px;
     font-style: italic;
     color: #5a3d2b;
-    
-    
-   
-
-
-  }
-
-  .Bar {
-    height: 45px;
-    width: 600px; 
-    background-color: #f5f5f5; /* Set a background color */
-    border: 2px solid #5a3d2b;
-    border-radius: 5px; /* Add rounded corners */
-    margin-bottom: 30px;
   }
 
 
@@ -173,6 +172,20 @@
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
     margin-top: 30px
+  }
+
+
+  .Bar {
+    height: 45px;
+    width: 600px; 
+    background-color: #f5f5f5; /* Set a background color */
+    border: 2px solid #5a3d2b;
+    border-radius: 5px; /* Add rounded corners */
+    margin-bottom: 30px;
+  }
+
+  .startButton {
+    margin-left: 5px;
   }
 
 
@@ -188,10 +201,6 @@
     left: 30px ;
   }
 
-
-  body {
-    background-color: #f2d8b3; /* sets the websites background color */
-  }
 
   .smallSearchBar {
     display: flex;
@@ -211,68 +220,10 @@
 }
 
 
-.layoutFlex {
-  display: flex;
-  justify-content: center; /* Aligns items on the main axis (horizontal by default) */
-  align-items: center; /* Aligns items on the cross axis (vertical by default) */
-  height: 10vh; /* Sets the height of the container to fill the viewport */
-}
-
-.rightSide {
-  flex:0.8;
-}
-.summaryButton {
-  margin-top: 50%;
-  margin-bottom: 50%;
-  flex: 0.8;    
-}
-.newButton {
-  flex: 0.8;
-  margin-top: 50%;
-
-}
-.saveButton {
-  flex: 0.8;
-  margin-top: 50%;
-
-}
-.buttonsParent {
-  display: flex;
-  flex-direction: column;
-  height: 100%; /* Full height to push content to the bottom */
-}
-
-.button {
-  background-color: #75c8ae; /* Green background */
-  color: #f5f5f5; /* White text */
-  width: 200px; /* Fixed width */
-  border: 2px solid #5a3d2b;
-  border-radius: 5px; /* Add rounded corners */
-  padding: 10px; /* Padding inside the buttons */
-  margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
-  cursor: pointer; /* Pointer cursor on hover */
-  transition: background-color 0.3s; /* Add a smooth transition for hover effect */
-}
-
-button:hover {
-  background-color: #afc4be; /* Change background color on hover */
-}
-
-
-.searchBar {
-  /* Centers the search field and button */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: start;
-  height: 100vh;
-  
-}
-
 .text-slide {
   text-align: center;
-
 }
+
 .text-slide>div{
   display: inline-block;
   text-align: left;
@@ -351,15 +302,6 @@ background-color: #5a3d2b;
 
 }
 
-.Bar {
-  height: 45px;
-  width: 600px; 
-  background-color: #f5f5f5; /* Set a background color */
-  border: 2px solid #5a3d2b;
-  border-radius: 5px; /* Add rounded corners */
-  margin-bottom: 30px;
-}
-
 
 /* For dropdown menu */
 .dropdown-container {
@@ -373,11 +315,11 @@ background-color: #5a3d2b;
 
 .dropdown-button {
   background-color: #75c8ae;
-  color: #5a3d2b;
+  color: #f5f5f5;
   text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
   font-size: 16px; /* Adjust the font size as needed */
   font-weight: bold; 
-  font-family: 'Comic Sans MS', cursive;
+  font-family: 'Arial', sans-serif; 
   width: 100px; /* Fixed width */
   border: 2px solid #5a3d2b;
   border-radius: 5px; /* Add rounded corners */
@@ -414,6 +356,8 @@ background-color: #5a3d2b;
   color: #5a3d2b; /* Changes text color  */
   font-family: 'Arial', sans-serif; 
   font-size: 16px; /* Adjust the font size as needed */
+  font-weight: bold; 
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
 }
 
 .dropdown-menu li:hover {
@@ -422,4 +366,6 @@ background-color: #5a3d2b;
 
 
 
-
+body {
+  background-color: #f2d8b3; /* sets the websites background color */
+}
