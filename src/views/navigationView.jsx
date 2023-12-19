@@ -57,7 +57,7 @@ function NavigationView(props) {
   const options = (
     <div className="dropdown-menu">
       <a href={isLoggedIn ? "#/saved" : "#/"}>{isLoggedIn ? "Saved" : "Home"}</a>
-      <a href="#/about">About</a>
+      <a href="/about">About</a>
       <button className="loginButton" onClick={loginACB}>
         {auth.currentUser ? 'Log Out' : 'Log In'}
       </button>
