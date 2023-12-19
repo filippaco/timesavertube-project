@@ -1,3 +1,6 @@
+import { initializeApp } from 'firebase/app';
+import { getAuth, GoogleAuthProvider } from 'firebase/auth';
+
 const firebaseConfig = {
   apiKey: "AIzaSyAQKPT_hWRXhl4wIwyS00ZyAUY5ozbg0fA",
   authDomain: "timesavertube.firebaseapp.com",
@@ -6,5 +9,9 @@ const firebaseConfig = {
   messagingSenderId: "1027338474523",
   appId: "1:1027338474523:web:ccf76804b6fc776b5e14be"
 };
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const provider = new GoogleAuthProvider();
 
+export { auth, provider };
 export default firebaseConfig; 
