@@ -16,6 +16,11 @@ function makeRouter(model) {
       element: <Options model={model} />,
     },
 
+    {
+      path: "/login",
+      element: <LoginView model={model} />,
+    },
+
   ]);
 }
 

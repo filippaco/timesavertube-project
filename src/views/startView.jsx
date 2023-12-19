@@ -24,8 +24,8 @@ function StartView(props){
   }
 
   async function searchNowACB() {
-    //const response = await fetchSubtitles(inputValue);
-    //setApiResponse(response);
+    const response = await fetchSubtitles(inputValue);
+    setApiResponse(response);
     window.location.hash = '/options';
   }
   
@@ -64,7 +64,7 @@ function StartView(props){
 
       {/* Display the API response */}
       <div className="apiResponse">
-        {apiResponse}
+        {"API RESPONSE HABIBTI" + apiResponse}
       </div>
 
     </div>
