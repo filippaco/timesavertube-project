@@ -1,32 +1,45 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { auth, provider } from '../firebaseConfig.js'; 
-import { getAuth, signInWithPopup, signOut, GoogleAuthProvider } from "firebase/auth";
+import { signInWithPopup, signOut } from "firebase/auth";
+
 
 
 export default function LoginView(props) {
-  function loginACB() {
-    auth.currentUser ? signOut(auth) : signInWithPopup(auth, provider);
-  }
+  const [user, setUser] = useState(null);
 
-  const handleAuthentication = async () => {
-    try {
-      const result = await signInWithPopup(auth, provider);
-      const user = result.user;
-      // Perform any additional actions you want with the user object
-      console.log("Logged in user:", user);
-    } catch (error) {
-      console.error("Authentication error:", error.message);
+  useEffect(() => {
+    // Set up a listener for changes in the authentication state
+    const unsubscribe = auth.onAuthStateChanged((authUser) => {
+      setUser(authUser);
+    });
+
+    // Clean up the listener when the component is unmounted
+    return () => {
+      unsubscribe();
+    };
+  }, []);
+
+  const loginACB = () => {
+    try{
+    if (auth.currentUser) {
+      // If the user is already logged in, sign out
+      signOut(auth);
+    } else {
+      // If the user is not logged in, sign in with Google
+      signInWithPopup(auth, provider);
     }
+  }
+  catch (error) {
+    console.error("Authentication error:", error.message);
+  }
   };
+  
 
   return (
     <div className="loginButtonContainer">
       <button className="loginButton" onClick={loginACB}>
         {auth.currentUser ? 'Log Out' : 'Log In'}
       </button>
-      {/*<button className="button" onClick={handleAuthentication}>
-        Log In with Google
-  </button>  removed this because we don't need two buttons */}
     </div>
   );
 }
