@@ -1,6 +1,7 @@
 import StartView from "../views/startView.jsx";
 import LoginView from "../views/loginView.jsx";
 import { observer } from "mobx-react-lite";
+import NavigationView from "../views/navigationView.jsx";
 
 
 export default 
@@ -41,7 +42,7 @@ observer(
             searchTextEvent={handleTextChangeACB}
           />
           {renderSearchView()}
-          <LoginView/> 
+          <NavigationView/> 
           </div>
       );
 });

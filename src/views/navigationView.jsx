@@ -1,12 +1,44 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import '/src/style.css'; 
 import timesavertube from '/src/logo.png';
+import { auth, provider } from '../firebaseConfig.js'; 
+import { signInWithPopup, signOut } from "firebase/auth";
 
 
 function NavigationView(props) {
   const [isOpen, setIsOpen] = useState(false);
   const [isLoggedIn] = useState(false);
   const [inputText, setInputText] = useState("");
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    // Set up a listener for changes in the authentication state
+    const unsubscribe = auth.onAuthStateChanged((authUser) => {
+      setUser(authUser);
+    });
+
+    // Clean up the listener when the component is unmounted
+    return () => {
+      unsubscribe();
+    };
+  }, []);
+
+  const loginACB = () => {
+    try{
+    if (auth.currentUser) {
+      // If the user is already logged in, sign out
+      signOut(auth);
+    } else {
+      // If the user is not logged in, sign in with Google
+      signInWithPopup(auth, provider);
+    }
+  }
+  catch (error) {
+    console.error("Authentication error:", error.message);
+  }
+  };
+
+
 
   const toggleDropdown = () => {
     setIsOpen(!isOpen);
@@ -26,7 +58,9 @@ function NavigationView(props) {
     <div className="dropdown-menu">
       <a href={isLoggedIn ? "#/saved" : "#/"}>{isLoggedIn ? "Saved" : "Home"}</a>
       <a href="#/about">About</a>
-      {!isLoggedIn && <a href="#/login">Login</a>}
+      <button className="loginButton" onClick={loginACB}>
+        {auth.currentUser ? 'Log Out' : 'Log In'}
+      </button>
     </div>
   );
 
