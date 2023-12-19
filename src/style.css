@@ -70,7 +70,7 @@
   
   .button {
     background-color: #75c8ae; /* Green background */
-    color: white; /* White text */
+    color: #f5f5f5; /* White text */
     width: 200px; /* Fixed width */
     border: 2px solid #5a3d2b;
     border-radius: 5px; /* Add rounded corners */
@@ -320,7 +320,7 @@
 
 .button {
   background-color: #75c8ae; /* Green background */
-  color: white; /* White text */
+  color: #f5f5f5; /* White text */
   width: 200px; /* Fixed width */
   border: 2px solid #5a3d2b;
   border-radius: 5px; /* Add rounded corners */
@@ -446,36 +446,61 @@ background-color: #5a3d2b;
 
 /* For dropdown menu */
 .dropdown-container {
-  position: relative;
-  display: inline-block;
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  margin-top: 20px;
   margin-right: 20px;
 }
 
 .dropdown-button {
-  background-color: #4caf50;
-  color: white;
-  padding: 10px;
-  border: none;
-  cursor: pointer;
+  background-color: #75c8ae;
+  color: #f5f5f5;
+  width: 100px; /* Fixed width */
+  border: 2px solid #5a3d2b;
+  border-radius: 5px; /* Add rounded corners */
+  padding: 10px; /* Padding inside the buttons */
+  margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+  font-family: 'Arial', sans-serif; /* Use your preferred font-family */
+
 }
+
 
 .dropdown-menu {
   position: absolute;
   top: 100%;
   right: 0;
-  background-color: #f9f9f9;
+  width: 100px; /* Fixed width */
+  background-color: #f2d8b3;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
   padding: 10px;
+  border-radius: 5px; /* Add rounded corners */
   list-style: none;
+  font-family: 'Arial', sans-serif; /* Use your preferred font-family */
   margin: 0;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
 }
 
-.dropdown-menu li {
-  padding: 8px;
-  cursor: pointer;
+
+.dropdown-menu a {
+  text-decoration: none;
+  padding: 5px;
+  width: auto;
+  text-align: center;
+  color: #5a3d2b; /* Changes text color  */
+  font-family: 'Arial', sans-serif; 
+  font-size: 16px; /* Adjust the font size as needed */
 }
 
 .dropdown-menu li:hover {
-  background-color: #ddd;
+  background-color: #afc4be;
 }
+
+
+
+
