@@ -1,5 +1,5 @@
 import React from 'react';
-import { auth, provider } from '../firebaseConfig.js'; // Adjust the path as needed
+import { auth, provider } from '../firebaseConfig.js'; 
 import { getAuth, signInWithPopup, signOut, GoogleAuthProvider } from "firebase/auth";
 
 
@@ -24,9 +24,9 @@ export default function LoginView(props) {
       <button className="loginButton" onClick={loginACB}>
         {auth.currentUser ? 'Log Out' : 'Log In'}
       </button>
-      <button className="button" onClick={handleAuthentication}>
+      {/*<button className="button" onClick={handleAuthentication}>
         Log In with Google
-      </button>
+  </button>  removed this because we don't need two buttons */}
     </div>
   );
 }

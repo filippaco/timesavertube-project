@@ -6,18 +6,21 @@ import timesavertube from '/src/logo.png';
 function NavigationView(props) {
   const [isOpen, setIsOpen] = useState(false);
   const [isLoggedIn] = useState(false);
+  const [inputText, setInputText] = useState("");
 
   const toggleDropdown = () => {
     setIsOpen(!isOpen);
   };
 
   const handleInputChangeACB = (e) => {
+    setInputText(e.target.value);
     props.searchTextEvent(e.target.value);
   };
 
   const searchNowACB = () => {
     // Run the API function HERE!!
   };
+  
 
   const options = (
     <div className="dropdown-menu">
@@ -29,7 +32,7 @@ function NavigationView(props) {
   );
 
 
-  
+
   return (
 
     <div className="navigation-container">
@@ -42,12 +45,12 @@ function NavigationView(props) {
             <input
               className="Bar"
               onChange={handleInputChangeACB}
-              //value={props.text}
+              value={inputText}
               placeholder="Enter video URL..."
             />
           </div>
           <div className="startButton">
-            <button className="button" onClick={searchNowACB} disabled={!props.text}>
+            <button className="button" onClick={searchNowACB}>
               Start
             </button>
           </div>
