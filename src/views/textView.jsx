@@ -6,7 +6,7 @@ import '/src/style.css';
 
 export default function TextView(props){
 return(
-      <div className='leftSide'>
+      <div className='textcontainer'>
         {props.textBody}
 
       </div>

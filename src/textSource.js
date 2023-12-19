@@ -4,7 +4,7 @@ export function createSummary(text) {
 	const url = 'https://text-analysis12.p.rapidapi.com/summarize-text/api/v1.1';
 
 	function keepSummaryACB(data){
-		return data.summary;
+		return JSON.stringify(data.summary);
 	  }
 
 	return fetch(url, {
@@ -22,7 +22,7 @@ export function createSummary(text) {
 	})
 	.then(responseACB)
 	.catch(errorACB)
-	.then(keepSummaryACB);
+	.then(keepSummaryACB)
   }
 
   
