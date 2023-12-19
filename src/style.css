@@ -93,6 +93,8 @@
 
   .buttonsParent {
     display: flex;
+    float: right;
+    padding: 40px;
     flex-direction: column;
     height: 100%; /* Full height to push content to the bottom */
   }
@@ -150,6 +152,7 @@
 
   .searchBar {
     /* Centers the search field and button */
+        display: none;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -191,8 +194,8 @@
 
   .smallLogo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */
-    height: 100px;
-    width: auto;
+    height: auto;
+    width: 200px;
     margin-bottom: 20px; /* Add space between the logo and the title */
     border-radius: 5px; /* Add rounded corners */
     margin-top: 30px;
@@ -218,90 +221,6 @@
     align-items: center;
   }
 }
-
-
-.text-slide {
-  text-align: center;
-}
-
-.text-slide>div{
-  display: inline-block;
-  text-align: left;
-  height : 40px;
-  line-height: 40px;
-  overflow:hidden;
-  font-size: 30px;
-}
-
-.text span {
-  display: block;
-  color: #f5f5f5;
-  padding : 0 10px
-
-}
-
-.text{
-  position: relative;
-  animation: text-animation ease 15s infinite;
-}
-
-@keyframes text-animation {
-  0% {
-    top : 0;
-
-  }
-
-  10% {
-    top: 0;
-  }
-
-  20% {
-    top: -40px;
-  }
-
-  30% {
-    top: -40px
-  } 
-  40% {
-    top: -80px
-  }
-
-  50% {
-    top: -80px
-  }
-  60% {
-    top: -120px
-  }
-  70% {
-    top: -120px
-  }
-  80% {
-    top: -160px
-  }
-  90% {
-    top: -160px
-  }
-  100% {
-    top: 0px
-  }
-  
-
-}
-span:nth-child(1){
-background-color: #5a3d2b;
-
-}
-
-span:nth-child(2){
-background-color: #5a3d2b;
-
-}
-
-span:nth-child(3){
-background-color: #5a3d2b;
-
-}
-
 
 /* For dropdown menu */
 .dropdown-container {
@@ -368,4 +287,19 @@ background-color: #5a3d2b;
 
 body {
   background-color: #f2d8b3; /* sets the websites background color */
+}
+
+.textcontainer{
+  position: absolute;
+  top: 25%;
+  left: 40px;
+  width: 40%;
+  height: 50%;
+  padding: 5px;
+  background-color: white;
+  overflow-y: scroll;
+  border: 2px solid #5a3d2b;
+  border-radius: 5px;
+  background-size: 20px 20px;
+  background-image: linear-gradient(180deg, transparent 18%, #ccc 18%, #ccc 19%, transparent 19%);
 }

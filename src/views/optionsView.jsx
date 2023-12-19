@@ -9,7 +9,6 @@ function OptionsView(props) {
   
   return (
     
-      <div className='layoutFlex'>
           <div className="buttonsParent">
             <div className="dropdownButton">
             {/* Pass isLoggedIn as a prop to the Dropdown component */}
@@ -35,7 +34,6 @@ function OptionsView(props) {
 
 
           </div>
-      </div>
   );
 }
 

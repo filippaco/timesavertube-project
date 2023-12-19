@@ -8,8 +8,8 @@ import NavigationView from '../views/navigationView.jsx';
 export default 
 observer(
     function Options(props){
-    //tänker att knappen ska kalla på setTextSummary som finns i textModel, o att det då ändrar texten som displayas i textview?
-    function setSummaryACB(text){
+
+        function setSummaryACB(text){
         return props.model.setTextSummary(text)
       }
 
