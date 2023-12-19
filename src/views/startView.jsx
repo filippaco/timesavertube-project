@@ -19,17 +19,11 @@ function StartView(props) {
 
   return (
     <div className="searchBar"> 
-      <div className="text-slide">
-        <div className="text-wrap">
-          <div className="text">
-            <span>UNLOCK the power of efficient learning</span>
-            <span>USE TimeSaverTube today</span>
-            <span>MAKE every study session count!</span>
-          </div>
-        </div>
-      </div>
+ 
       
       <img src={timesavertube} className="logo" alt="TimeSaverTube Logo" />
+      <div className='info'> Unlock the power of efficient learning </div>
+  
       
       <input
         className="Bar"
