@@ -1,26 +1,25 @@
-export default 
-  function resolvePromise(prms, promiseState) {
-  if (prms === null) { 
-    return;
-  }
-    
+function resolvePromise(prms, promiseState) {
+  // Initialize promiseState properties
   promiseState.promise = prms;
   promiseState.data = null;
   promiseState.error = null;
 
-  const lastPromise = prms;
+  // Define the data callback function
+  function promiseDataACB(data) {
+      if (promiseState.promise === prms)
+          promiseState.data = data;
+  }
 
-  function promiseFulfilledACB(data){
-    if (promiseState.promise === lastPromise) {
-        promiseState.data = data;
-      }}
-    
-  function errorACB(error){
-    if (promiseState.promise === lastPromise) {
+  // Define the error callback function
+  function errorACB(error) {
+    if (promiseState.promise === prms)
       promiseState.error = error;
-    }}
+  }
 
-  
-  return prms.then(promiseFulfilledACB).catch(errorACB)
+  // Attempt to resolve the promise and handle the result,
+  if (promiseState.promise !== null )  
+      prms.then(promiseDataACB).catch(errorACB);
 
 }
+
+export default resolvePromise;
