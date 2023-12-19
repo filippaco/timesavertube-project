@@ -6,14 +6,12 @@ import timesavertube from '/src/logo.png';
 function NavigationView(props) {
   const [isOpen, setIsOpen] = useState(false);
   const [isLoggedIn] = useState(false);
-  const [inputText, setInputText] = useState("");
 
   const toggleDropdown = () => {
     setIsOpen(!isOpen);
   };
 
   const handleInputChangeACB = (e) => {
-    setInputText(e.target.value);
     props.searchTextEvent(e.target.value);
   };
 
@@ -44,12 +42,12 @@ function NavigationView(props) {
             <input
               className="Bar"
               onChange={handleInputChangeACB}
-              value={inputText}
+              //value={props.text}
               placeholder="Enter video URL..."
             />
           </div>
           <div className="startButton">
-            <button className="button" onClick={searchNowACB}>
+            <button className="button" onClick={searchNowACB} disabled={!props.text}>
               Start
             </button>
           </div>

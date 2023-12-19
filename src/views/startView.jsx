@@ -5,11 +5,9 @@ import timesavertube from '/src/logo.png';
 
 function StartView(props) {
   // State to hold the input value
-  const [inputValue, setInputValue] = useState(props.text || '');
 
   function handleInputChangeACB(e) {
     // Update the state to the new input value
-    setInputValue(e.target.value);
     props.searchTextEvent(e.target.value);
   }
 
@@ -26,11 +24,11 @@ function StartView(props) {
       <input
         className="Bar"
         onChange={handleInputChangeACB}
-        value={inputValue}
+        value={props.text}
         placeholder="Enter video URL..."
       />
       
-      <button className="button" onClick={searchNowACB} disabled={!inputValue.trim()}>
+      <button className="button" onClick={searchNowACB} disabled={!props.text}>
         Start
       </button>
 
