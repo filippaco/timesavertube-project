@@ -27,7 +27,6 @@ function NavigationView(props) {
       <a href={isLoggedIn ? "#/saved" : "#/"}>{isLoggedIn ? "Saved" : "Home"}</a>
       <a href="#/about">About</a>
       {!isLoggedIn && <a href="#/login">Login</a>}
-      {/* Add your log out option here */}
     </div>
   );
 
