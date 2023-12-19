@@ -25,7 +25,7 @@ function Dropdown() {
           </button>
           {isOpen && (
             <div className="dropdown-menu">
-              {/* Use Link from React Router instead of <a> */}
+              <a href="#/login">Login</a>  {/* Add login directory here */}
               <a href={isLoggedIn ? "#/saved" : "#/"}>{isLoggedIn ? "Saved" : "Home"}</a>
               <a href="#/about">About</a>
               {/* Add your log out option here */}
