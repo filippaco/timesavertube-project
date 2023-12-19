@@ -13,7 +13,7 @@ function StartView(props) {
   }
 
   function searchNowACB() {
-    // Run the API function HERE (?)
+    // Run the youtube captions API function HERE (?)
     window.location.hash = '/options';
   }
 

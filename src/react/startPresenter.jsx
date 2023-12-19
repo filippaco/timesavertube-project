@@ -1,4 +1,4 @@
-import StartView from "../views/startView.jsx"
+import StartView from "../views/startView.jsx";
 import LoginView from "../views/loginView.jsx";
 import { observer } from "mobx-react-lite";
 

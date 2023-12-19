@@ -1,9 +1,11 @@
 
 function OptionsView(props) {
+
   function summaryClickACB(evt){
     props.onSummaryClick(evt.target.value)
   }
 
+  
   return (
     
       <div className='layoutFlex'>
@@ -26,7 +28,7 @@ function OptionsView(props) {
                     <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">Back</button>
               </div>
 
-              
+
           </div>
       </div>
   );

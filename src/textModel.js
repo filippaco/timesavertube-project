@@ -1,5 +1,5 @@
 import resolvePromise from "./resolvePromise";
-import {createSummary} from './textSource'
+import {createSummary} from "./textSource";
 
 export default {
   searchPromiseState: {},
