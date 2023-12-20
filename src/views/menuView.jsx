@@ -31,7 +31,7 @@ function MenuView(props) {
     <div className="navigation-container">
         <div className="dropdown-container">
             <button onClick={toggleDropdown} className="dropdown-button">
-            Options
+            Menu
             </button>
             {isOpen && <div className="dropdown-menu">{options}</div>}
         </div>
