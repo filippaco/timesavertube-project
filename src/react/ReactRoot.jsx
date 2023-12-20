@@ -2,6 +2,7 @@ import { observer } from "mobx-react-lite";
 import { createHashRouter, RouterProvider } from "react-router-dom";
 import Start from "./startPresenter.jsx";
 import Options from "./optionsPresenter.jsx";
+import About from "./aboutPresenter.jsx";
 
 function makeRouter(model) {
   return createHashRouter([
@@ -15,6 +16,10 @@ function makeRouter(model) {
       element: <Options model={model} />,
     },
 
+    {
+      path: "/about",
+      element: <About model={model} />,
+    },
 
 
   ]);

@@ -91,6 +91,17 @@
   }
   
 
+  .homeButton, .aboutButton {
+    background-color: #75c8ae;
+    color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+
   .buttonsParent {
     display: flex;
     float: right;
@@ -136,10 +147,15 @@
 
   .loginButton {
     background-color: #75c8ae;
-    color: f5f5f5;
+    color: #f5f5f5;
     border: 2px solid #5a3d2b;
     border-radius: 5px;
     padding: 10px;
+    color: #5a3d2b; /* Changes text color  */
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; /* Adjust the font size as needed */
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
     cursor: pointer;
     transition: background-color 0.3s;
   }
