@@ -6,10 +6,10 @@ function About() {
   return(
     <div>
         <AboutView/>
-        <MenuView isLoggedIn={props.isLoggedIn} />
+        <MenuView/>
     </div>
 
-  )
+  );
 }
 
 export default About;

@@ -3,6 +3,8 @@ import { createHashRouter, RouterProvider } from "react-router-dom";
 import Start from "./startPresenter.jsx";
 import Options from "./optionsPresenter.jsx";
 import About from "./aboutPresenter.jsx";
+import Profile from "./profilePresenter.jsx";
+
 
 function makeRouter(model) {
   return createHashRouter([
@@ -21,6 +23,10 @@ function makeRouter(model) {
       element: <About model={model} />,
     },
 
+    {
+      path: "/profile",
+      element: <Profile model={model} />,
+    },
 
   ]);
 }

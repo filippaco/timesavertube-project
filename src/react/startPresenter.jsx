@@ -41,7 +41,7 @@ observer(
             searchTextEvent={handleTextChangeACB}
           />
           {renderSearchView()}
-          <MenuView isLoggedIn={props.isLoggedIn} />
+          <MenuView/>
           <LoginView/>
           </div>
       );
