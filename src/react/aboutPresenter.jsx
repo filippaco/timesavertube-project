@@ -1,6 +1,8 @@
-import aboutView from "../views/aboutView";
+import React from 'react';
+import AboutView from "../views/aboutView.jsx";
 
-export default
-    function About(){
-        return <aboutView/>;
-    }
+function About() {
+  return <AboutView />;
+}
+
+export default About;
