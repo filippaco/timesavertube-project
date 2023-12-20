@@ -46,15 +46,23 @@ export function createSummary(text) {
   }
 
 export function fetchSubtitles(videoId){
-	url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/%7BvideoId%7D.srt'
+	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/'
 
-	return fetch(url, {
+	function keepResultsACB(data){
+		return data;
+	  }
+
+	return fetch(url+videoId+"?lang=en", {
     method: 'GET',
     headers: {
       'X-RapidAPI-Key': API_KEY,
       'X-RapidAPI-Host': 'subtitles-for-youtube.p.rapidapi.com'
     }})
 	.then(responseACB)
+	.then(data => {
+		console.log('API Response:', data);
+		return data;
+	  })
 	.then(errorACB)
   };
 

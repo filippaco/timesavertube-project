@@ -1,5 +1,6 @@
 import resolvePromise from "./resolvePromise";
 import {createSummary} from "./textSource";
+import fetchSubtitles from "./textSource";
 
 export default {
   currentTextPromiseState: {},
@@ -20,7 +21,7 @@ async setTextSummary() {
 
 
   setTextBody(text) {
-    console.log(text);
+    
     this.textInput.text = text;
 
     //testing
