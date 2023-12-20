@@ -48,10 +48,6 @@ export function createSummary(text) {
 export function fetchSubtitles(videoId){
 	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/'
 
-	function keepResultsACB(data){
-		return data;
-	  }
-
 	return fetch(url+videoId+"?lang=en", {
     method: 'GET',
     headers: {

@@ -19,7 +19,6 @@ async setTextSummary() {
     }
   },
 
-
   setTextBody(text) {
     
     this.textInput.text = text;
@@ -28,7 +27,23 @@ async setTextSummary() {
     console.log(this.textInput.text)
   },
 
-  
+  async handleURL(){  
+    const url = this.textInput.text;
+    console.log("hello"+url) 
+    const videoID = url.replace("https://www.youtube.com/watch?v=", "") //so we only retrieve the videoID
+    console.log("hi"+videoID)
+
+    const subtitles = await fetchSubtitles(videoID);
+
+    const concatenatedText = subtitles.map(subtitle => subtitle.text).join(' ');
+    console.log('Concatenated Text:', concatenatedText); 
+
+    this.textInput.text = concatenatedText;
+
+    //testing
+    console.log(this.textInput.text)
+  },
+    
 }
 
 

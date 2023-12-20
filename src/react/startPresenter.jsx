@@ -13,6 +13,10 @@ observer(
         props.model.setTextBody(value);
     }
 
+    function handleStartClickACB(text){
+      props.model.handleURL(text);
+    }
+
     
     // render search component
     return (
@@ -20,6 +24,7 @@ observer(
           <StartView
             text={props.model.textInput?.text || ''} 
             searchTextEvent={handleTextChangeACB}
+            onStartClick={handleStartClickACB}
           />
           <MenuView isLoggedIn={props.isLoggedIn} />
           <LoginView/>
