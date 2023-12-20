@@ -23,12 +23,22 @@
     height:100vh;
   } 
 
+  
   .mainContent {
     display: flex;
-    flex-direction: column;
-    flex: 1;
+    justify-content: left; /* Keep the content centered horizontally */
+    align-items: left;     /* Keep the content centered vertically */
+    flex-direction: column;  /* Stack children vertically */
     padding: 20px;
-    height:100%;
+    height: 100%;
+    margin-top: 50px;
+  }
+  
+  /* Adjust the width of the .info container to control its position */
+  .info {
+    width: 80%; /* Adjust the width based on your preference */
+    max-width: 600px; /* Optional: Set a maximum width to prevent the content from spreading too wide on larger screens */
+    text-align: left; /* Align text to the left */
   }
 
   .searchResultsBody {
@@ -181,6 +191,7 @@
     margin-bottom: 30px;
     font-style: italic;
     color: #5a3d2b;
+    text-align: left; /* Align text to the left */
   }
 
 
