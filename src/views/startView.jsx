@@ -10,7 +10,8 @@ function StartView(props){
     props.searchTextEvent(e.target.value);
   }
 
-  async function searchNowACB() {
+  function startClickACB(evt) {
+    props.onStartClick(evt.target.value)
     window.location.hash = '/options';
   }
   
@@ -28,7 +29,7 @@ function StartView(props){
         placeholder="Enter video URL..."
       />
       
-      <button className="button" onClick={searchNowACB} disabled={!props.text}>
+      <button className="button" onClick={startClickACB} disabled={!props.text}>
         Start
       </button>
 
