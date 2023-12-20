@@ -42,13 +42,6 @@
   }
 
 
-
-  .searchResultsBody {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
   .layoutFlex {
     display: flex;
     justify-content: center; /* Aligns items on the main axis (horizontal by default) */
