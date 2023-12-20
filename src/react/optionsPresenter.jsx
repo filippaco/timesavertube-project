@@ -5,6 +5,8 @@ import { observer } from "mobx-react-lite";
 import NavigationView from '../views/navigationView.jsx';
 import MenuView from '../views/menuView.jsx';
 
+
+
 export default 
 observer(
     function Options(props){
@@ -21,22 +23,22 @@ observer(
 
         return (
             <div>
-        <NavigationView
-        text={props.model.textInput?.text || ''} 
-        searchTextEvent={handleTextChangeACB}
-        />
+                <NavigationView
+                text={props.model.textInput?.text || ''} 
+                searchTextEvent={handleTextChangeACB}
+                />
 
-        <TextView
-        textBody={props.model.textInput.text}
-        />
-        
-        <OptionsView 
-        onSummaryClick={setSummaryACB}
-        />
+                <TextView
+                textBody={props.model.textInput.text}
+                />
+                
+                <OptionsView 
+                onSummaryClick={setSummaryACB}
+                />
 
-        <MenuView/>
+                <MenuView/>
 
-        </div>)
+            </div>)
 
     });
     

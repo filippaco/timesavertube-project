@@ -32,7 +32,6 @@ observer(
         props.model.setTextBody(value);
     }
 
-
     
     // render search component
     return (
