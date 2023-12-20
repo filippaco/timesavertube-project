@@ -1,11 +1,23 @@
 import React, { useState, useEffect } from 'react';
+import { auth } from '../firebaseConfig.js'; 
 
 
 
 function MenuView(props) {
 
-    const {isLoggedIn} = props;
-    const [isOpen, setIsOpen] = useState(false);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    // Check the user's authentication status and update the state accordingly
+    const unsubscribe = auth.onAuthStateChanged((user) => {
+      setIsLoggedIn(!!user); // Set to true if user is logged in, false otherwise
+    });
+  
+    return () => {
+      unsubscribe();
+    };
+  }, []);
 
 
     function aboutACB() {
@@ -18,12 +30,17 @@ function MenuView(props) {
 
     const options = (
         <div className="dropdown-menu">
-            <a href={props.isLoggedIn ? "#/saved" : "#/"} className="homeButton">
-            {props.isLoggedIn ? "Saved" : "Home"}
-            </a>      
-            <a href="#/about" className="aboutButton">
-            About
-            </a>     
+          <a href="#/" className="homeButton">
+          Home
+          </a>  
+          {isLoggedIn && (
+          <a href="#/profile" className="profileButton">
+            Profile
+          </a>
+          )}      
+          <a href="#/about" className="aboutButton">
+          About
+          </a>     
         </div>
     )
 
