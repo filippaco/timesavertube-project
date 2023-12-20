@@ -180,12 +180,10 @@
 
   .searchBar {
     /* Centers the search field and button */
-        display: none;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: start;
-    height: 100vh;
   }
 
   .info {
@@ -220,6 +218,13 @@
     margin-left: 5px;
   }
 
+  .startContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 150px;
+  }
 
   .smallLogo {
     max-width: 100%; /* Ensure the logo doesn't exceed its original size */

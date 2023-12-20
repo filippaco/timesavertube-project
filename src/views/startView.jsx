@@ -18,20 +18,22 @@ function StartView(props){
 
 
   return (
-    <div className="searchBar"> 
-      <img src={timesavertube} className="logo" alt="TimeSaverTube Logo" />
-      <div className='info'> Unlock the power of efficient learning </div>
-  
-      <input
-        className="Bar"
-        onChange={handleInputChangeACB}
-        value={props.text}
-        placeholder="Enter video URL..."
-      />
-      
-      <button className="button" onClick={startClickACB} disabled={!props.text}>
-        Start
-      </button>
+    <div className='startContainer'>
+      <div className="searchBar"> 
+        <img src={timesavertube} className="logo" alt="TimeSaverTube Logo" />
+        <div className='info'> Unlock the power of efficient learning </div>
+    
+        <input
+          className="Bar"
+          onChange={handleInputChangeACB}
+          value={props.text}
+          placeholder="Enter video URL..."
+        />
+        
+        <button className="button" onClick={startClickACB} disabled={!props.text}>
+          Start
+        </button>
+      </div>
 
   </div>
 
