@@ -1,14 +1,9 @@
 import React, { useState } from 'react';
 import '/src/style.css';  
 import timesavertube from '/src/logo.png';
-import fetchSubtitles from '/src/youtubeSubtitles';
 
 function StartView(props){
-
   // State to hold the input value
-
-  const [inputValue, setInputValue] = useState(props.text || '');
-  const [apiResponse, setApiResponse] = useState('');
 
   function handleInputChangeACB(e) {
     // Update the state to the new input value
@@ -16,8 +11,6 @@ function StartView(props){
   }
 
   async function searchNowACB() {
-    const response = await fetchSubtitles(inputValue);
-    setApiResponse(response);
     window.location.hash = '/options';
   }
   
@@ -38,12 +31,6 @@ function StartView(props){
       <button className="button" onClick={searchNowACB} disabled={!props.text}>
         Start
       </button>
-
-
-      {/* Display the API response */}
-      <div className="apiResponse">
-        {"API RESPONSE HABIBTI" + apiResponse}
-      </div>
 
   </div>
 
