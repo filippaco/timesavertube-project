@@ -21,12 +21,7 @@ observer(
             text={props.model.textInput?.text || ''} 
             searchTextEvent={handleTextChangeACB}
           />
-<<<<<<< Updated upstream
-          {renderSearchView()}
-          <MenuView/>
-=======
           <MenuView isLoggedIn={props.isLoggedIn} />
->>>>>>> Stashed changes
           <LoginView/>
           </div>
       );
