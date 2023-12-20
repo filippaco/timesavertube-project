@@ -38,13 +38,7 @@ function NavigationView(props) {
   }
   };
 
-  function aboutACB() {
-    window.location.hash = '/about';
-  }
 
-  const toggleDropdown = () => {
-    setIsOpen(!isOpen);
-  };
 
   const handleInputChangeACB = (e) => {
     setInputText(e.target.value);
@@ -61,7 +55,7 @@ function NavigationView(props) {
         <a href={isLoggedIn ? "#/saved" : "#/"} className="homeButton">
         {isLoggedIn ? "Saved" : "Home"}
         </a>      
-        <a href="#/about" className="aboutButton">
+        <a href="/about" className="aboutButton">
         About
         </a>     
         <button className="loginButton" onClick={loginACB}>
@@ -96,12 +90,7 @@ function NavigationView(props) {
         </div>
       </div>
 
-      <div className="dropdown-container">
-        <button onClick={toggleDropdown} className="dropdown-button">
-          Options
-        </button>
-        {isOpen && <div className="dropdown-menu">{options}</div>}
-      </div>
+     
     </div>
   );
 }

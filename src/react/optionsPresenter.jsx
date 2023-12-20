@@ -3,7 +3,7 @@ import OptionsView from "../views/optionsView.jsx"
 import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
 import NavigationView from '../views/navigationView.jsx';
-
+import MenuView from '../views/menuView.jsx';
 
 export default 
 observer(
@@ -33,6 +33,10 @@ observer(
         <OptionsView 
         onSummaryClick={setSummaryACB}
         />
+
+        <MenuView/>
+
         </div>)
+
     });
     

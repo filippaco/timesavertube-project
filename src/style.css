@@ -141,17 +141,16 @@
   .loginButtonContainer {
     position: absolute;
     top: 30;
-    right: 30px;
+    left: 30px;
   }
 
 
   .loginButton {
-    background-color: #f2d8b3;
+    background-color: #75c8ae;
     color: #f5f5f5;
     border: 2px solid #5a3d2b;
     border-radius: 5px;
     padding: 10px;
-    color: #5a3d2b; /* Changes text color  */
     font-family: 'Arial', sans-serif; 
     font-size: 16px; /* Adjust the font size as needed */
     font-weight: bold; 
