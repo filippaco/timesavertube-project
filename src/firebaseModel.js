@@ -20,7 +20,7 @@ function modelToPersistence(model) {
     }
 }
 
-function persistenceToModel(data,model){
+function persistenceToModel(data, model){
     
     if (!data) {
     //default data
