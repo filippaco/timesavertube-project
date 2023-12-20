@@ -1,8 +1,15 @@
 import React from 'react';
 import AboutView from "../views/aboutView.jsx";
+import MenuView from '../views/menuView.jsx';
 
 function About() {
-  return <AboutView />;
+  return(
+    <div>
+        <AboutView/>
+        <MenuView/>
+    </div>
+
+  )
 }
 
 export default About;
