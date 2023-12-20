@@ -9,8 +9,11 @@ function NavigationView(props) {
     props.searchTextEvent(e.target.value);
   };
 
-  function searchNowACB() {
+
+  function startClickACB(evt) {
+    props.onStartClick(evt.target.value)
     window.location.hash = '/options';
+    
   }
 
 
@@ -32,7 +35,7 @@ function NavigationView(props) {
             />
           </div>
           <div className="startButton">
-            <button className="button" onClick={searchNowACB}>
+            <button className="button" onClick={startClickACB} disabled={!props.text}>
               Start
             </button>
           </div>
