@@ -2,49 +2,32 @@ import resolvePromise from "./resolvePromise";
 import {createSummary} from "./textSource";
 
 export default {
-  searchPromiseState: {},
+  currentTextPromiseState: {},
   searchParams: {},
   textInput: {},
 
-  setTextSummary(text) {
-    this.textInput.text = text;
+async setTextSummary() {
+    if (this.textInput.text) {
+      const summary = await createSummary(this.textInput.text);
+      this.currentTextPromiseState.promise = Promise.resolve();
+      this.currentTextPromiseState.summary = summary;
+      this.textInput.text = summary;
+
+    } else {
+      console.warn('No text to summarize.');
+    }
   },
 
 
   setTextBody(text) {
     console.log(text);
     this.textInput.text = text;
+
+    //testing
+    console.log(this.textInput.text)
   },
 
-
-
-  addToSaved(){
-    //TODO
-  },
-
-
-  removeFromSaved(){
-    //TODO
-  },
-
-
-  currentText(){
-    // ????
-  }, 
-
-
-
-  doSearch(searchParams){
-    // defining a searchResultsPromiseState model property, whose initial value is the empty object {}
-    this.searchResultsPromiseState = {};
-    
-    // Assuming searchDishes returns a promise
-    this.searchResultsPromiseState.promise = searchDishes(searchParams);
-
-    // Use resolvePromise to handle promise resolution
-    resolvePromise(this.searchResultsPromiseState.promise, this.searchResultsPromiseState);
-}
-
+  
 }
 
 
