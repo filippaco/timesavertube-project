@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 
 function MenuView(props) {
 
-    const [isLoggedIn] = useState(false);
+    const {isLoggedIn} = props;
     const [isOpen, setIsOpen] = useState(false);
 
 
@@ -18,8 +18,8 @@ function MenuView(props) {
 
     const options = (
         <div className="dropdown-menu">
-            <a href={isLoggedIn ? "#/saved" : "#/"} className="homeButton">
-            {isLoggedIn ? "Saved" : "Home"}
+            <a href={props.isLoggedIn ? "#/saved" : "#/"} className="homeButton">
+            {props.isLoggedIn ? "Saved" : "Home"}
             </a>      
             <a href="#/about" className="aboutButton">
             About

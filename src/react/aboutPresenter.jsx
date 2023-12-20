@@ -6,7 +6,7 @@ function About() {
   return(
     <div>
         <AboutView/>
-        <MenuView/>
+        <MenuView isLoggedIn={props.isLoggedIn} />
     </div>
 
   )
