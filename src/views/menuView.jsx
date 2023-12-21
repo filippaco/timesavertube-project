@@ -35,16 +35,19 @@ function MenuView(props) {
         <div className="dropdown-menu">
           {!isHomePage && (
           <a href="#/" className="homeButton">
-          Home
+            Home
           </a>
           )} 
+          <a href="#/options" className="optionsButton">
+            Options
+          </a>
           {isLoggedIn && (
           <a href="#/profile" className="profileButton">
             Profile
           </a>
           )}      
           <a href="#/about" className="aboutButton">
-          About
+            About
           </a>     
         </div>
     )
