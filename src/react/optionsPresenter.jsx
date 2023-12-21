@@ -4,6 +4,7 @@ import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
 import NavigationView from '../views/navigationView.jsx';
 import MenuView from '../views/menuView.jsx';
+import LoginView from '../views/loginView.jsx';
 
 
 
@@ -37,6 +38,8 @@ observer(
                 />
 
                 <MenuView isLoggedIn={props.isLoggedIn}/>
+
+                <LoginView/>
 
             </div>)
 
