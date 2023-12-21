@@ -32,8 +32,8 @@ async setTextSummary() {
     const videoID = url.replace("https://www.youtube.com/watch?v=", "") //so we only retrieve the videoID
 
 
-    //const subtitles = await fetchSubtitles(videoID);
-    const subtitles = "NÄÄMEN ffffffffffffffffffffffffffffffffffffffffffffffffffTJNEA";
+    const subtitles = await fetchSubtitles(videoID);
+    //const subtitles = "NÄÄMEN ffffffffffffffffffffffffffffffffffffffffffffffffffTJNEA";
     this.currentTextPromiseState.promise = Promise.resolve();
     this.currentTextPromiseState.subtitles = subtitles;
 
