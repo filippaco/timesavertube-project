@@ -41,10 +41,7 @@ async setTextSummary() {
     this.currentTextPromiseState.promise = Promise.resolve();
     this.currentTextPromiseState.subtitles = subtitles;
 
-    const concatenatedText = subtitles.map(subtitle => subtitle.text).join(' ');
-    console.log('Concatenated Text:', concatenatedText);
-
-    this.textInput.text = concatenatedText;}
+    this.textInput.text = subtitles;}
 
     // Testing
     console.log(this.textInput.text);
