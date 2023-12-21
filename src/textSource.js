@@ -45,6 +45,7 @@ export function createSummary(text) {
 	});
   }
 
+
 export function fetchSubtitles(videoId){
 	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/'
 
@@ -56,8 +57,12 @@ export function fetchSubtitles(videoId){
     }})
 	.then(responseACB)
 	.then(data => {
-		console.log('API Response:', data);
-		return data;
+		const subtitleTexts = data.map(sub => sub.text); // Extracting the text from each subtitle object
+		
+		// Join texts into a single string.
+		console.log(subtitleTexts.join(' ').trim());
+		return subtitleTexts.join(' ').trim();
+
 	  })
 	.then(errorACB)
   };
