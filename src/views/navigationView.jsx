@@ -27,7 +27,6 @@ function NavigationView(props) {
             <input
               className="Bar"
               onChange={handleInputChangeACB}
-              value={props.text}
               placeholder="Enter video URL..."
             />
           </div>

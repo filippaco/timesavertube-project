@@ -9,8 +9,24 @@ function StartView(props) {
     props.searchTextEvent(e.target.value);
   }
 
+<<<<<<< Updated upstream
   function startACB() {
     window.location.hash = '/options';
+=======
+  async function startClickACB(evt) {
+    await props.checkURLEvent(evt.target.value)
+
+    console.log("startClickACB: before onStartClick");
+    props.onStartClick(evt.target.value);
+    console.log("startClickACB: after onStartClick, props.urlState:", props.urlState);
+
+    if(props.urlState === true){
+      console.log("hi")
+      window.location.hash = '/options';}
+    else{
+      console.log("No")
+    }
+>>>>>>> Stashed changes
   }
   
   return (

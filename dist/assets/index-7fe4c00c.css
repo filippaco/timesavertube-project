@@ -1,0 +1,342 @@
+/* A debug class, used to separate components graphically during development */
+
+.debug {
+  border-style:solid;
+  
+}  
+
+.right {
+  text-align:right;
+}
+
+.left {
+  text-align:left;
+}
+
+.center {
+  text-align:center;
+}
+
+@media screen and (min-width: 768px){
+  .horizontalFlexParent{ 
+    display:flex;  
+    height:100vh;
+  } 
+
+  
+  .mainContent {
+    display: flex;
+    justify-content: left; /* Keep the content centered horizontally */
+    align-items: left;     /* Keep the content centered vertically */
+    flex-direction: column;  /* Stack children vertically */
+    padding: 20px;
+    height: 100%;
+    margin-top: 50px;
+    margin-right: 200px;
+  }
+  
+  .aboutInfo {
+    width: 50%; /* Adjust the width based on your preference */
+    max-width: 600px; /* Optional: Set a maximum width to prevent the content from spreading too wide on larger screens */
+    text-align: left; /* Align text to the left */
+  }
+
+  .profileInfo {
+    max-width: 600px;
+    text-align: left;
+    margin-top: 60px;
+  }
+
+  .profileText {
+    margin-top: 20px;
+  }
+
+
+  .layoutFlex {
+    display: flex;
+    justify-content: center; /* Aligns items on the main axis (horizontal by default) */
+    align-items: center; /* Aligns items on the cross axis (vertical by default) */
+    height: 10vh; /* Sets the height of the container to fill the viewport */
+  }
+
+  
+  .leftSide { 
+    max-width: 30%;
+    max-height : 50%
+  }
+
+  .rightSide {
+    flex:0.8;
+  }
+
+
+  .summaryButton {
+    margin-top: 50%;
+    margin-bottom: 50%;
+    flex: 0.8;    
+  }
+  
+  .summaryButtonContainer {
+    position: absolute;
+    top: 40%;
+    right: 30%; 
+  }
+
+
+  .newButton {
+    flex: 0.8;
+    margin-top: 50%;
+  }
+  
+  .newButtonContainer {
+    position: absolute;
+    top: 50%;
+    right: 29%; 
+  }
+
+  .saveButton {
+    flex: 0.8;
+    margin-top: 50%;
+  }
+
+  .saveButtonContainer {
+    position: absolute;
+    top: 60%;
+    right: 30%; 
+  }
+  
+
+
+  .homeButton, .aboutButton, .profileButton {
+    background-color: #f2d8b3;
+    color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+
+  .buttonsParent {
+    display: flex;
+    float: right;
+    padding: 40px;
+    flex-direction: column;
+    height: 100%; /* Full height to push content to the bottom */
+  }
+  
+
+  .button {
+    background-color: #75c8ae; /* Green background */
+    color: #f5f5f5; /* White text */
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; /* Adjust the font size as needed */
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+    width: 200px; /* Fixed width */
+    border: 2px solid #5a3d2b;
+    border-radius: 5px; /* Add rounded corners */
+    padding: 10px; /* Padding inside the buttons */
+    margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+  }
+
+  button:hover {
+    background-color: #afc4be; /* Change background color on hover */
+  }
+
+
+  .marginButton {
+    margin-right: 10px; /* Replace with the desired margin */
+    margin-bottom: 20px; /* Add some space below the button */
+  }
+
+
+  .loginButtonContainer {
+    position: absolute;
+    top: 30;
+    left: 30px;
+  }
+
+
+  .loginButton {
+    background-color: #75c8ae;
+    color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; /* Adjust the font size as needed */
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  
+  .loginButton:hover {
+    background-color: #afc4be;
+  }
+
+
+  .searchBar {
+    /* Centers the search field and button */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+  }
+
+  .info {
+    font-size: 25px;
+    margin-bottom: 30px;
+    font-style: italic;
+    color: #5a3d2b;
+    text-align: left; /* Align text to the left */
+  }
+
+
+  .logo {
+    max-width: 100%; /* Ensure the logo doesn't exceed its original size */
+    height: auto;
+    width: 500px;
+    margin-bottom: 20px; /* Add space between the logo and the title */
+    border-radius: 5px; /* Add rounded corners */
+    margin-top: 30px
+  }
+
+
+  .Bar {
+    height: 45px;
+    width: 600px; 
+    background-color: #f5f5f5; /* Set a background color */
+    border: 2px solid #5a3d2b;
+    border-radius: 5px; /* Add rounded corners */
+    margin-bottom: 30px;
+  }
+
+  .startButton {
+    margin-left: 5px;
+  }
+
+  .startContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 150px;
+  }
+
+  .smallLogo {
+    max-width: 100%; /* Ensure the logo doesn't exceed its original size */
+    height: auto;
+    width: 200px;
+    margin-bottom: 20px; /* Add space between the logo and the title */
+    border-radius: 5px; /* Add rounded corners */
+    margin-top: 30px;
+    position: absolute;
+    top: 10px;
+    left: 30px ;
+  }
+
+
+  .smallSearchBar {
+    display: flex;
+    position: absolute; /* Fixed position to keep it at the top left */
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin-top: 30px;
+    padding: 10px; /* Adjust padding as needed */
+    justify-content: center;
+  }
+
+  .searchBarContent {
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* For dropdown menu */
+.dropdown-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.dropdown-button {
+  background-color: #75c8ae;
+  color: #f5f5f5;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+  font-size: 16px; /* Adjust the font size as needed */
+  font-weight: bold; 
+  font-family: 'Arial', sans-serif; 
+  width: 100px; /* Fixed width */
+  border: 2px solid #5a3d2b;
+  border-radius: 5px; /* Add rounded corners */
+  padding: 10px; /* Padding inside the buttons */
+  margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+}
+
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 100px; /* Fixed width */
+  background-color: #f2d8b3;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 5px; /* Add rounded corners */
+  list-style: none;
+  font-family: 'Arial', sans-serif; 
+  margin: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.dropdown-menu a {
+  text-decoration: none;
+  padding: 5px;
+  width: auto;
+  text-align: center;
+  color: #5a3d2b; /* Changes text color  */
+  font-family: 'Arial', sans-serif; 
+  font-size: 16px; /* Adjust the font size as needed */
+  font-weight: bold; 
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+}
+
+.dropdown-menu li:hover {
+  background-color: #afc4be;
+}
+
+
+
+body {
+  background-color: #f2d8b3; /* sets the websites background color */
+}
+
+.textcontainer{
+  position: absolute;
+  top: 25%;
+  left: 40px;
+  width: 40%;
+  height: 50%;
+  padding: 5px;
+  background-color: white;
+  overflow-y: scroll;
+  border: 2px solid #5a3d2b;
+  border-radius: 5px;
+  background-size: 20px 20px;
+  background-image: linear-gradient(180deg, transparent 18%, #ccc 18%, #ccc 19%, transparent 19%);
+}

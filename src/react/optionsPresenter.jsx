@@ -18,12 +18,17 @@ observer(
         props.model.setTextBody(value);
     }
 
+    function handleStartClickACB(text){
+        props.model.handleURL(text);
+      }
+
 
         return (
             <div>
                 <NavigationView
-                text={props.model.textInput?.text || ''} 
+                text={props.model.textInput?.text} 
                 searchTextEvent={handleTextChangeACB}
+                onStartClick={handleStartClickACB}
                 />
 
                 <TextView
