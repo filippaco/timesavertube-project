@@ -13,31 +13,21 @@ const rf = ref(db, PATH);
 
 // Convert model to a format suitable for Firebase persistence
 function modelToPersistence(model) {
-    console.log("In persistence");
-  // Transform the model here as needed before saving to Firebase
   return {
-    generatedText: model.textBody || "" // cannot save undefined to firebase
+    generatedText: model.textBody || "" // Use a default value to avoid undefined
   };
 }
 
 // Convert persisted data back to model format
-function persistenceToModel(data, model) {
-  if (!data) {
-    // If there's no data, return the default model
-    return Promise.resolve(model);
-  } else {
-    // Transform the data from Firebase format back to the model format
-    // Example: model.title = data.title;
-    return Promise.resolve(model);
-  }
+function persistenceToModel(persistedData, model) {
+  // creating a new object with the updated values
+  const newModel = { ...model, textBody: persistedData?.generatedText || "" };
+  return newModel; // No need for Promise.resolve here since it's synchronous
 }
 
 // Save the model to Firebase
 function saveToFirebase(model) {
-  console.log("saving trhyin", model);  
   if (model) {
-    console.log("READY");
-    // Convert the model to persistence format and save it to Firebase
     return set(rf, modelToPersistence(model));
   } else {
     return Promise.reject(new Error("Model is not ready"));
@@ -45,28 +35,24 @@ function saveToFirebase(model) {
 }
 
 // Read data from Firebase and convert it to model format
-function readFromFirebase(model) {
-  //model.ready = false; // Set the model as not ready before reading
-
-  // Function to handle the data after reading from Firebase
-  function getDataACB(snapshot) {
-    return persistenceToModel(snapshot.val(), model);
-  }
-
-  // Function to mark the model as ready after the data is read and processed
-  function modelReadyACB() {
-    model.ready = true;
-  }
-
-  // Read the data from Firebase, process it, and then mark the model as ready
-  //return get(rf).then(getDataACB).then(modelReadyACB);
-  return get(rf).then(getDataACB);
+function readFromFirebase() {
+  return get(rf).then(snapshot => {
+    // Convert the data from Firebase format back to the model format
+    const data = snapshot.val();
+    console.log(data.generatedText);
+    return data.generatedText;
+  });
 }
 
 // Function to subscribe to Firebase updates and handle saving to Firebase
-export default function connectToFirebase(model, watchFunction) {
+function connectToFirebase(model, watchFunction) {
   // Read data from Firebase when connecting
-  readFromFirebase(model);
+  readFromFirebase(model).then(updatedModel => {
+    // Update the model with the data from Firebase
+    Object.assign(model, updatedModel);
+    // Call the provided watchFunction with the updated model
+    watchFunction(model);
+  });
 
   // Define what happens when changes are detected
   function checkACB() {

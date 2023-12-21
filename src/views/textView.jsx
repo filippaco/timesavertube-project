@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { saveToFirebase } from '/src/firebaseModel.js';
+import { saveToFirebase, readFromFirebase } from '/src/firebaseModel.js';
 import '/src/style.css';
 
 export default function TextView(props) {
@@ -13,6 +13,13 @@ export default function TextView(props) {
     const handleSave = () => {
         // Construct the object to save based on the current text state
         saveToFirebase(props); // Make sure to pass the correct object to save
+        readFromFirebase()
+        .then(value => {
+            console.log("From database:", value);
+        })
+        .catch(error => {
+            console.error("Error reading from Firebase:", error);
+        });
     };
 
     return (
