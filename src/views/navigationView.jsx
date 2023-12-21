@@ -22,7 +22,7 @@ function NavigationView(props) {
     <div className="navigation-container">
       <div className="logo-and-search-container">
         <div className="smallLogoContainer">
-          <img src={timesavertube} alt="TimesaverTube Logo" className="smallLogo" onClick={function backToStart(){window.location.hash = '/';}} />
+          <img src={timesavertube} alt="TimesaverTube Logo" className="smallLogo" onClick={function backToStart(){console.log('Clicked on logo'); window.location.hash = '/';}} />
         </div>
 
         <div className="smallSearchBar">
