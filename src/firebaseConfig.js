@@ -3,7 +3,7 @@ import { getAuth, GoogleAuthProvider } from 'firebase/auth';
 
 const firebaseConfig = {
   apiKey: "AIzaSyAQKPT_hWRXhl4wIwyS00ZyAUY5ozbg0fA",
-  authDomain: "https://timesavertube-default-rtdb.europe-west1.firebasedatabase.app",
+  authDomain: "timesavertube.firebaseapp.com",
   projectId: "timesavertube",
   storageBucket: "timesavertube.appspot.com",
   databaseURL: "https://timesavertube-default-rtdb.europe-west1.firebasedatabase.app",
