@@ -5,8 +5,18 @@ import { addDoc, collection, getDocs, query, where } from 'firebase/firestore';
 import { auth } from '../firebaseConfig.js';
 import {createSummary} from "../textSource.js"; 
 
+
 function ProfileView() {
   const [savedTexts, setSavedTexts] = useState([]);
+
+  // Function to save a new text
+  const saveTextWithSummary = (text) => {
+    // Assuming `createSummary` is a function that creates a summary for a given text
+    const summary = createSummary(text);
+    
+    // Update the state with the new saved text
+    setSavedTexts([...savedTexts, { originalText: text, summary }]);
+  };
 
   useEffect(() => {
     // Fetch saved texts when the component mounts
@@ -29,6 +39,7 @@ function ProfileView() {
     }
   };
 
+  // move to options??
   const saveTextWithSummary = async (originalText) => {
     try {
       // Call the createSummary function to get the summarized text
@@ -63,28 +74,28 @@ function ProfileView() {
         <div className="info">
           <h1>Your Profile</h1>
 
-          {/* Example: Button to save a new text with a summary */}
-          <button onClick={() => saveTextWithSummary('Sample Text to Summarize')}>
-            Save Sample Text with Summary
-          </button>
 
           {savedTexts.length > 0 ? (
-            <div>
-              <h2>Saved Texts:</h2>
-              <ul>
-                {savedTexts.map((text, index) => (
-                  <li key={index} className="profileText">
-                    <strong>Original Text:</strong> {text.originalText}, <strong>Summary:</strong> {text.summary}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : (
-            <p>No texts saved yet.</p>
-          )}
-        </div>
+          <div>
+            <h2>Saved Texts:</h2>
+            <ul className="savedTextsList">
+              {savedTexts.map((text, index) => (
+                <li key={index} className="profileText">
+                  <div className="savedTextCard">
+                    <p className="originalText">{text.originalText}</p>
+                    <p className="summaryText">Summary: {text.summary}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <p>No texts saved yet.</p>
+        )}
       </div>
     </div>
+  </div>
+
   );
 }
 

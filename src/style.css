@@ -308,6 +308,31 @@
     display: flex;
     align-items: center;
   }
+
+  .savedTextCard {
+    position: absolute;
+    background-color: #fff; /* White background */
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .originalText {
+    font-weight: bold;
+    font-size: 16px;
+    color: #5a3d2b;
+  }
+  
+  .summaryText {
+    font-size: 14px;
+    color: #5a3d2b;
+  }
+  
+  .savedTextsList {
+    list-style: none;
+    padding: 0;
+  }
 }
 
 /* For dropdown menu */
@@ -370,7 +395,6 @@
 .dropdown-menu li:hover {
   background-color: #afc4be;
 }
-
 
 
 body {
