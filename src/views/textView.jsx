@@ -1,27 +1,25 @@
 import React, { useState } from 'react';
-import { saveToFirebase } from '/src/firebaseModel.js'; // Import your Firebase save function
+import { saveToFirebase } from '/src/firebaseModel.js';
 import '/src/style.css';
 
 export default function TextView(props) {
     const [text, setText] = useState("");
 
     const handleTextChange = (event) => {
-        setText(event.target.value);
+        // Update text based on contentEditable div's innerText
+        setText(event.currentTarget.innerText);
     };
 
     const handleSave = () => {
-        saveToFirebase(props); // Save the text to Firebase
+        // Construct the object to save based on the current text state
+        saveToFirebase(props); // Make sure to pass the correct object to save
     };
 
     return (
-        <div className="textcontainer">
-            <textarea
-                value={text}
-                onChange={handleTextChange}
-                placeholder="Enter text here..."
-            />
+        <div className="textcontainer" onInput={handleTextChange} onBlur={handleTextChange}>
+            {/* Display the current text, which will be edited directly */}
+            {props.textBody}
             <button onClick={handleSave}>Save to Firebase</button>
-            <div>{text}</div> {/* Display the current text */}
         </div>
     );
 }

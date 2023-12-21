@@ -46,7 +46,7 @@ function saveToFirebase(model) {
 
 // Read data from Firebase and convert it to model format
 function readFromFirebase(model) {
-  model.ready = false; // Set the model as not ready before reading
+  //model.ready = false; // Set the model as not ready before reading
 
   // Function to handle the data after reading from Firebase
   function getDataACB(snapshot) {
@@ -59,7 +59,8 @@ function readFromFirebase(model) {
   }
 
   // Read the data from Firebase, process it, and then mark the model as ready
-  return get(rf).then(getDataACB).then(modelReadyACB);
+  //return get(rf).then(getDataACB).then(modelReadyACB);
+  return get(rf).then(getDataACB);
 }
 
 // Function to subscribe to Firebase updates and handle saving to Firebase
