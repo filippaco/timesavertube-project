@@ -168,6 +168,47 @@
   }
 
 
+  .infoCircle {
+    position: absolute;
+    top: 410px;
+    right: 460px;
+  }
+  
+  .questionMark {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #5a3d2b;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+    cursor: help;
+  }
+  
+  .infoBox {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    width: 200px;
+    background-color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    display: none;
+  }
+  
+  .infoCircle:hover .infoBox {
+    display: block;
+  }
+  
+  .infoText {
+    font-size: 14px;
+    color: #5a3d2b;
+    margin-bottom: 8px;
+  }
+
+
   .searchBar {
     /* Centers the search field and button */
     display: flex;

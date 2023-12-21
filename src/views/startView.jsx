@@ -3,6 +3,8 @@ import '/src/style.css';
 import timesavertube from '/src/logo.png';
 
 function StartView(props){
+
+
   // State to hold the input value
 
   function handleInputChangeACB(e) {
@@ -26,16 +28,29 @@ function StartView(props){
         <input
           className="Bar"
           onChange={handleInputChangeACB}
-          placeholder="Enter video URL..."
+          placeholder="Enter Youtube video URL..."
         />
         
         <button className="button" onClick={startClickACB} disabled={!props.text}>
           Start
         </button>
+
+
+      {/* Info Circle */}
+   
+          <div className="infoCircle">
+            <span className="questionMark">?</span>
+            <div className="infoBox">
+              <p className="infoText">
+                Welcome! To get started, paste the URL of the Youtube video you want to analyze.
+              </p>
+              <p className="infoText">
+                This tool will provide you with a summary and sentiment analysis of the video content.
+              </p>
+            </div>
+          </div>
       </div>
-
-  </div>
-
+    </div>
   );
 }
 
