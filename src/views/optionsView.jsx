@@ -42,12 +42,6 @@ function OptionsView(props) {
                     <button className="button" onClick={saveAsPDF}>Save</button>
               </div>
 
-              {/*
-              <div className="newButton"> 
-                    <button onClick = {function sendToStartCB(){window.location.hash = '/'}} className="button marginButton">Back</button>
-              </div>*/}
-
-
           </div>
   );
 }
