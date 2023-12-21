@@ -1,7 +1,22 @@
 import NavigationView from "../views/navigationView";
-import React from 'react';
+import React, { useState, useEffect } from 'react';
+import { auth } from '../firebaseConfig.js'; 
+
 
 function OptionsView(props) {
+
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  useEffect(() => {
+    // Check the user's authentication status and update the state accordingly
+    const unsubscribe = auth.onAuthStateChanged((user) => {
+      setIsLoggedIn(!!user); // Set to true if user is logged in, false otherwise
+    });
+  
+    return () => {
+      unsubscribe();
+    };
+  }, []);
 
   function summaryClickACB(evt){
     props.onSummaryClick(evt.target.value)
@@ -31,11 +46,12 @@ function OptionsView(props) {
               </div>
               
                         
-              <div className="saveButton">   {/*lastFlexChild */}         
-                    <button className="button" onClick={saveText}>Save</button>
-              </div>
-
-          </div>
+              {isLoggedIn ? ( // Render the "Save" button only if the user is logged in
+        <div className="saveButton">   {/*lastFlexChild */}         
+          <button className="button" onClick={saveText}>Save</button>
+        </div>
+      ) : null}
+    </div>
   );
 }
 

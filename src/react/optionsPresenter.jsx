@@ -37,7 +37,7 @@ observer(
                 onSummaryClick={setSummaryACB}
                 />
 
-                <MenuView isLoggedIn={props.isLoggedIn}/>
+                <MenuView/>
 
                 <LoginView/>
 
