@@ -1,14 +1,27 @@
-// to be included in the optionsPresenter, will handle the text from the videos
+import React, { useState } from 'react';
+import { saveToFirebase } from '/src/firebaseModel.js'; // Import your Firebase save function
+import '/src/style.css';
 
-import React, { useState, useEffect } from 'react';
-import '/src/style.css'; 
+export default function TextView(props) {
+    const [text, setText] = useState("");
 
+    const handleTextChange = (event) => {
+        setText(event.target.value);
+    };
 
-export default function TextView(props){
-return(
-      <div className='textcontainer'>
-        {props.textBody}
+    const handleSave = () => {
+        saveToFirebase(props); // Save the text to Firebase
+    };
 
-      </div>
-)
+    return (
+        <div className="textcontainer">
+            <textarea
+                value={text}
+                onChange={handleTextChange}
+                placeholder="Enter text here..."
+            />
+            <button onClick={handleSave}>Save to Firebase</button>
+            <div>{text}</div> {/* Display the current text */}
+        </div>
+    );
 }

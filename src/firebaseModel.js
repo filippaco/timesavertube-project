@@ -11,18 +11,12 @@ const db = getDatabase(app);
 const PATH = "group27";
 const rf = ref(db, PATH);
 
-// Write data to the specified path in the database
-set(ref(db, `${PATH}/test`), "Testing connection")
-  .then(() => console.log("Data written to Firebase"))
-  .catch((error) => console.error("Error writing to Firebase", error));
-
 // Convert model to a format suitable for Firebase persistence
 function modelToPersistence(model) {
+    console.log("In persistence");
   // Transform the model here as needed before saving to Firebase
   return {
-    // Example transformation
-    // title: model.title,
-    // content: model.content,
+    generatedText: model.textBody || "" // cannot save undefined to firebase
   };
 }
 
@@ -40,7 +34,9 @@ function persistenceToModel(data, model) {
 
 // Save the model to Firebase
 function saveToFirebase(model) {
-  if (model.ready) {
+  console.log("saving trhyin", model);  
+  if (model) {
+    console.log("READY");
     // Convert the model to persistence format and save it to Firebase
     return set(rf, modelToPersistence(model));
   } else {

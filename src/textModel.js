@@ -23,9 +23,6 @@ async setTextSummary() {
   setTextBody(text) {
     
     this.textInput.text = text;
-
-    //testing
-    console.log(this.textInput.text)
   },
 
   async handleURL(){  
@@ -36,15 +33,11 @@ async setTextSummary() {
 
 
     const subtitles = await fetchSubtitles(videoID);
-    console.log("hi"+subtitles)
-
+    //const subtitles = "NÄÄMEN ffffffffffffffffffffffffffffffffffffffffffffffffffTJNEA";
     this.currentTextPromiseState.promise = Promise.resolve();
     this.currentTextPromiseState.subtitles = subtitles;
 
     this.textInput.text = subtitles;}
-
-    // Testing
-    console.log(this.textInput.text);
   },
     
 }
