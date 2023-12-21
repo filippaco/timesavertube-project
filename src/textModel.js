@@ -40,6 +40,10 @@ async setTextSummary() {
     this.textInput.text = subtitles;}
   },
     
+   saveTextWithSummary(){
+    const summary = createSummary(text);
+    setSavedTexts([...savedTexts, { originalText: text, summary }]);
+    }
 }
 
 

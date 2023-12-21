@@ -9,14 +9,7 @@ import {createSummary} from "../textSource.js";
 function ProfileView() {
   const [savedTexts, setSavedTexts] = useState([]);
 
-  // Function to save a new text
-  const saveTextWithSummary = (text) => {
-    // Assuming `createSummary` is a function that creates a summary for a given text
-    const summary = createSummary(text);
-    
-    // Update the state with the new saved text
-    setSavedTexts([...savedTexts, { originalText: text, summary }]);
-  };
+
 
   useEffect(() => {
     // Fetch saved texts when the component mounts
@@ -39,33 +32,7 @@ function ProfileView() {
     }
   };
 
-  // move to options??
-  const saveTextWithSummary = async (originalText) => {
-    try {
-      // Call the createSummary function to get the summarized text
-      const summary = await createSummary(originalText);
-
-      if (auth.currentUser) {
-        const userId = auth.currentUser.uid;
-        const textsCollection = collection('texts');
-
-        // Add the original text, summary, and other details to the "texts" collection
-        const docRef = await addDoc(textsCollection, {
-          userId,
-          originalText,
-          summary,
-          timestamp: new Date(),
-        });
-
-        console.log('Text with summary saved with ID:', docRef.id);
-
-        // Fetch and update the saved texts after saving
-        await fetchSavedTexts();
-      }
-    } catch (error) {
-      console.error('Error saving text with summary:', error.message);
-    }
-  };
+ 
 
   return (
     <div className="smallLogoContainer">
