@@ -39,6 +39,14 @@ export default function LoginView(props) {
     <div className="loginButtonContainer">
       <button className="loginButton" onClick={loginACB}>
         {auth.currentUser ? 'Log Out' : 'Log In'}
+        <div className="infoBoxLogin">
+          <p className="infoTextLogin">
+            Log in to access additional features and personalized content.
+          </p>
+          <p className="infoTextLogin">
+            The Google login page will open in a new tab.
+          </p>
+        </div>
       </button>
     </div>
   );

@@ -24,7 +24,7 @@ function StartView(props){
       <div className="searchBar"> 
         <img src={timesavertube} className="logo" alt="TimeSaverTube Logo" />
         <div className='info'> Unlock the power of efficient learning </div>
-    
+
         <input
           className="Bar"
           onChange={handleInputChangeACB}
