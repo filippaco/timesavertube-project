@@ -9,7 +9,7 @@ const db= getDatabase(app)
 const PATH="group27";
 const rf = ref(db, PATH)
 
-//set(ref(db, PATH+"/test"), "dummy");
+set(ref(db, PATH+"/test"), "dummy");
 
 
 function modelToPersistence(model) {
