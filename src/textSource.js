@@ -46,26 +46,30 @@ export function createSummary(text) {
   }
 
 
-export function fetchSubtitles(videoId){
-	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/'
-
-	return fetch(url+videoId+"?lang=en", {
-    method: 'GET',
-    headers: {
-      'X-RapidAPI-Key': API_KEY,
-      'X-RapidAPI-Host': 'subtitles-for-youtube.p.rapidapi.com'
-    }})
-	.then(responseACB)
-	.then(data => {
-		const subtitleTexts = data.map(sub => sub.text); // Extracting the text from each subtitle object
-		
-		// Join texts into a single string.
-		console.log(subtitleTexts.join(' ').trim());
-		return subtitleTexts.join(' ').trim();
-
-	  })
-	.then(errorACB)
-  };
+  async function fetchSubtitles(videoId) {
+	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/';
+	try {
+	  const response = await fetch(url + videoId + "?lang=en", {
+		method: 'GET',
+		headers: {
+		  'X-RapidAPI-Key': API_KEY,
+		  'X-RapidAPI-Host': 'subtitles-for-youtube.p.rapidapi.com'
+		}
+	  });
+  
+	  if (!response.ok) {
+		throw new Error('Network response was not ok: ' + response.statusText);
+	  }
+  
+	  const data = await response.json();
+	  const subtitleTexts = data.map(sub => sub.text);
+	  return subtitleTexts.join(' ').trim();
+	} catch (error) {
+	  console.error('Error fetching subtitles:', error);
+	  throw error; // This will propagate the error to be handled where the function is called.
+	}
+  }
+  
 
 
 export default fetchSubtitles;
