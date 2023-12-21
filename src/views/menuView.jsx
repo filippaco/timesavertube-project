@@ -8,6 +8,9 @@ function MenuView(props) {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
+  const isHomePage = window.location.hash === '#/';
+
+
   useEffect(() => {
     // Check the user's authentication status and update the state accordingly
     const unsubscribe = auth.onAuthStateChanged((user) => {
@@ -30,9 +33,11 @@ function MenuView(props) {
 
     const options = (
         <div className="dropdown-menu">
+          {!isHomePage && (
           <a href="#/" className="homeButton">
           Home
-          </a>  
+          </a>
+          )} 
           {isLoggedIn && (
           <a href="#/profile" className="profileButton">
             Profile
