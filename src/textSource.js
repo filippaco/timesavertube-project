@@ -62,7 +62,9 @@ export function createSummary(text) {
 	  }
   
 	  const data = await response.json();
-	  const subtitleTexts = data.map(sub => sub.text);
+	  // Adding a dot after each subtitle text piece
+	  const subtitleTexts = data.map(sub => sub.text + '.');
+	  // Join the subtitle texts
 	  return subtitleTexts.join(' ').trim();
 	} catch (error) {
 	  console.error('Error fetching subtitles:', error);
@@ -70,6 +72,5 @@ export function createSummary(text) {
 	}
   }
   
-
-
-export default fetchSubtitles;
+  export default fetchSubtitles;
+  
