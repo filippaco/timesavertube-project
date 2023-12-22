@@ -23,10 +23,17 @@ export default function TextView(props) {
     };
 
     return (
-        <div className="textcontainer" onInput={handleTextChange} onBlur={handleTextChange}>
-            {/* Display the current text, which will be edited directly */}
-            {props.textBody}
-            <button onClick={handleSave}>Save to Firebase</button>
+        <div className="containerFlex">
+            <div className="topFlex">
+                <div className="textcontainer" onInput={handleTextChange} onBlur={handleTextChange}>
+                    {props.textBody}
+                </div>
+            </div>
+            <div className="bottomFlex">
+                <button className="saveButton" onClick={handleSave}>
+                    Save to Firebase
+                </button>
+            </div>
         </div>
-    );
-}
+      );
+    }

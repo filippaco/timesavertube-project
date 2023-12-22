@@ -30,24 +30,28 @@ observer(
         return (
             <div>
                 <NavigationView
-                text={props.model.textInput?.text || ''} 
+                text={props.model.textInput?.text || ''}
                 searchTextEvent={handleTextChangeACB}
                 />
-
-                <TextView
-                textBody={props.model.textInput.text}
+        
+                {/* Flex container for side-by-side layout */}
+                <div className='optionsFlex'>
+                    <div className='leftOptionsFlex'>
+                    <TextView
+                        textBody={props.model.textInput.text}
+                    />
+                    </div>
+                    <div className='rightOptionsFlex'>
+                    <OptionsView
+                        onSummaryClick={setSummaryACB}
+                        saveTextWithSummary={handleSaveACB}
                 />
-                
-                <OptionsView 
-                onSummaryClick={setSummaryACB}
-                saveTextWithSummary={handleSaveACB} 
-                />
-
-                <MenuView/>
-
-                <LoginView/>
-
-            </div>)
+                </div>
+            </div>
+      
+            <MenuView />
+            <LoginView />
+          </div>)
 
     });
     

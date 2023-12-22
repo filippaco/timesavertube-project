@@ -16,7 +16,6 @@ function ProfileView() {
       } else {
         // User is not authenticated
         console.log("User is not authenticated");
-        // You may handle redirection to login or other logic here
       }
     });
 
@@ -45,7 +44,7 @@ function ProfileView() {
           <h1>Your Profile</h1>
           {savedTexts.length > 0 ? (
             <div>
-              <h2>Saved Texts:</h2>
+              <h2>Most recently saved text:</h2>
               <ul className="savedTextsList">
               {savedTexts.map((text, index) => (
                 <li key={index} className="profileText">
