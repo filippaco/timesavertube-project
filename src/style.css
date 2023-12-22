@@ -26,8 +26,8 @@
   
   .mainContent {
     display: flex;
-    justify-content: left; /* Keep the content centered horizontally */
-    align-items: left;     /* Keep the content centered vertically */
+    justify-content: left; 
+    align-items: left;     
     flex-direction: column;  /* Stack children vertically */
     padding: 20px;
     height: 100%;
@@ -36,9 +36,9 @@
   }
   
   .aboutInfo {
-    width: 50%; /* Adjust the width based on your preference */
-    max-width: 600px; /* Optional: Set a maximum width to prevent the content from spreading too wide on larger screens */
-    text-align: left; /* Align text to the left */
+    width: 50%; 
+    max-width: 600px; 
+    text-align: left; 
   }
 
   .profileInfo {
@@ -406,6 +406,7 @@
 
 body {
   background-color: #f2d8b3; /* sets the websites background color */
+  overflow: hidden; /* Prevent scrolling */
 }
 
 .textcontainer{
