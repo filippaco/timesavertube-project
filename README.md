@@ -21,6 +21,20 @@ The user have the option to log in to the website, which allows them to save the
 
 ### How to setup
 
+Prerequisities:
+
+- Node.js and npm installed on your machine. 
+
+1. Clone this to your local maschine : git clone https://github.com/yourusername/timesavertube.git
+
+2. Navigate the project directory: cd timesavertube
+
+3. Install the required dependencies: npm install
+
+4. Configure API setting by editig the "apiConfig.js" file with your API credentials. 
+
+5. Start the development server : npm run dev
+
 
 ## Our project file structure 
 - `src/`
