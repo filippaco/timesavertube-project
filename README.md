@@ -29,9 +29,6 @@ In the development of TimeSaverTube, our team has implemented various features t
     aboutPresenter.jsx: Manages the presentation logic for the About view.
     profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts.
 
-### What We still plan to do
-- Integrate the second API to extract subtitles from provided YouTube links.
-- Provide a responsive design for a seamless user experience as possible.
 
 
 ## Our project file structure 
