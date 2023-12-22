@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import OptionsView from "../views/optionsView.jsx"
 import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
-import NavigationView from '../views/navigationView.jsx';
 import MenuView from '../views/menuView.jsx';
 import LoginView from '../views/loginView.jsx';
 import { saveToFirebase } from "../firebaseModel";
@@ -23,9 +22,6 @@ observer(
           }
 
       
-        function handleTextChangeACB(value) {
-            props.model.setTextBody(value);
-        }
         function handleSaveACB(textToSave) {
             // Here you would implement the actual save logic
             console.log("Saving text with summary:", textToSave);
@@ -47,12 +43,6 @@ observer(
 
         return (
             <div>
-                <NavigationView
-                text={props.model.textInput?.text || ''} 
-                searchTextEvent={handleTextChangeACB}
-                onStartClick={handleStartClickACB}
-                />
-
                 <TextView
                 textBody={props.model.textInput.text}
                 />

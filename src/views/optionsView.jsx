@@ -1,7 +1,8 @@
-import NavigationView from "../views/navigationView";
 import React, { useState, useEffect } from 'react';
 import { auth } from '../firebaseConfig.js'; 
 import { saveToFirebase} from "../firebaseModel";
+import timesavertube from '/src/logo.png';
+
 
 
 function OptionsView(props) {
@@ -60,11 +61,17 @@ function OptionsView(props) {
   
   
   return (
-    
+          
           <div className="buttonsParent">
+
+        
+          <div className="smallLogoContainer">
+          <img src={timesavertube} alt="TimesaverTube Logo" className="smallLogo" onClick={function backToStart(){console.log('Clicked on logo'); window.location.hash = '/';}} />
+        </div>
+
             <div className="dropdownButton">
-            {/* Pass isLoggedIn as a prop to the Dropdown component */}
-            <NavigationView options={props.options} isLoggedIn={props.isLoggedIn} />
+
+
           </div>
               <div className="summaryButton"> {/*topFlexChild */} 
                     <button className="button" onClick={summaryClickACB}>Summary</button>

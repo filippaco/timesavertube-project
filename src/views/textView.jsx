@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { saveToFirebase, readFromFirebase } from '/src/firebaseModel.js';
 import '/src/style.css';
 
 export default function TextView(props) {

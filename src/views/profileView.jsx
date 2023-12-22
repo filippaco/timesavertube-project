@@ -19,14 +19,12 @@ function ProfileView() {
       }
     });
 
-    // Clean up the listener when the component unmounts
     return () => unsubscribe();
   }, []);
 
   function readText() {
     readFromFirebase()
       .then(data => {
-        // Check if data is an object and has the property 'text'
         if (data && typeof data === 'object' && data.hasOwnProperty('text')) {
           setSavedTexts([data.text]); // Set the saved texts to an array containing this single text
         } else {
