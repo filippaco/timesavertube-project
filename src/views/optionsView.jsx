@@ -43,19 +43,17 @@ function OptionsView(props) {
       return;
     }
     setIsSaveButtonClicked(true);
-    props.saveTextWithSummary(props.text);
   
-    // Assuming props.text is the text you want to save and it's a serializable data type (like String)
-    const dataToSave = { text: props.text }; // Create a simple object with only the data you want to save
+    const dataToSave = { text: props.text };
   
     saveToFirebase(dataToSave)
       .then(() => {
           console.log("Saved successfully to Firebase");
-          setIsSaveButtonClicked(true); // Reset the save button state
+          setIsSaveButtonClicked(true);
       })
       .catch(error => {
           console.error("Error saving to Firebase:", error);
-          setIsSaveButtonClicked(false); // Reset the save button state in case of an error
+          setIsSaveButtonClicked(false); // reset save button state in case of an error
       });
   };
   

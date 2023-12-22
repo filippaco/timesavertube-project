@@ -4,11 +4,7 @@ import timesavertube from '/src/logo.png';
 
 function StartView(props){
 
-
-  // State to hold the input value
-
   function handleInputChangeACB(e) {
-    // Update the state to the new input value
     props.searchTextEvent(e.target.value);
   }
 

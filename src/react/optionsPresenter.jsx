@@ -1,12 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
 import OptionsView from "../views/optionsView.jsx"
 import TextView from "../views/textView.jsx"
 import { observer } from "mobx-react-lite";
 import MenuView from '../views/menuView.jsx';
 import LoginView from '../views/loginView.jsx';
-import { saveToFirebase } from "../firebaseModel";
-
-
 
 
 export default 
@@ -21,26 +18,6 @@ observer(
             props.model.getSentimentAnalysis(text);
           }
 
-      
-        function handleSaveACB(textToSave) {
-            // Here you would implement the actual save logic
-            console.log("Saving text with summary:", textToSave);
-            // For example, calling the Firebase function:
-            saveToFirebase({ text: textToSave })
-              .then(() => {
-                // Handle successful save
-              })
-              .catch(error => {
-                // Handle any errors
-              });
-          }
-
-        function handleStartClickACB(text){
-            props.model.handleURL(text);
-          }
-    
-
-
         return (
             <div>
                 <TextView
@@ -50,7 +27,6 @@ observer(
                 <OptionsView 
                 onSummaryClick={setSummaryACB}
                 onSentimentClick={setSentimentACB}
-                saveTextWithSummary={handleSaveACB} 
                 text={props.model.textInput?.text || ''}                 
                 />
 

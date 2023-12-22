@@ -16,9 +16,8 @@ function MenuView() {
 
 
     useEffect(() => {
-      // Check the user's authentication status and update the state accordingly
       const unsubscribe = auth.onAuthStateChanged((user) => {
-        setIsLoggedIn(!!user); // Set to true if user is logged in, false otherwise
+        setIsLoggedIn(!!user); // set to true if user is logged in, false otherwise
       });
     
       return () => {

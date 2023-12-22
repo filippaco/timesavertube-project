@@ -17,8 +17,6 @@ observer(
       props.model.handleURL(text);
     }
 
-    
-    // render search component
     return (
         <div>
           <StartView
