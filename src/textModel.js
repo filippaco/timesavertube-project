@@ -1,4 +1,3 @@
-import resolvePromise from "./resolvePromise";
 import {createSummary} from "./textSource";
 import {fetchSubtitles} from "./textSource";
 import { sentimentAnalysis } from "./textSource";
@@ -50,7 +49,7 @@ async setTextSummary() {
       const sentiment = await sentimentAnalysis(this.textInput.text);
       this.currentTextPromiseState.promise = Promise.resolve();
       this.currentTextPromiseState.sentiment = sentiment;
-      this.textInput.text = sentiment;
+      this.textInput.sentiment = sentiment;
 
     } else {
       console.warn('No text');
