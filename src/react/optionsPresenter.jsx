@@ -16,6 +16,10 @@ observer(
         return props.model.setTextSummary(text)
         }
 
+        function setSentimentACB(text){
+            props.model.getSentimentAnalysis(text);
+          }
+
       
         function handleTextChangeACB(value) {
             props.model.setTextBody(value);
@@ -27,11 +31,18 @@ observer(
             // Add your save logic here, such as updating MobX state or making an API call
         }
 
+        function handleStartClickACB(text){
+            props.model.handleURL(text);
+          }
+    
+
+
         return (
             <div>
                 <NavigationView
                 text={props.model.textInput?.text || ''}
                 searchTextEvent={handleTextChangeACB}
+                onStartClick={handleStartClickACB}
                 />
         
                 {/* Flex container for side-by-side layout */}
@@ -44,6 +55,7 @@ observer(
                     <div className='rightOptionsFlex'>
                     <OptionsView
                         onSummaryClick={setSummaryACB}
+                        onSentimentClick={setSentimentACB}
                         saveTextWithSummary={handleSaveACB}
                 />
                 </div>

@@ -46,7 +46,7 @@ export function createSummary(text) {
   }
 
 
-  async function fetchSubtitles(videoId) {
+  export async function fetchSubtitles(videoId) {
 	const url = 'https://subtitles-for-youtube.p.rapidapi.com/subtitles/';
 	try {
 	  const response = await fetch(url + videoId + "?lang=en", {
@@ -71,6 +71,37 @@ export function createSummary(text) {
 	  throw error; // This will propagate the error to be handled where the function is called.
 	}
   }
+
+export function sentimentAnalysis(text){
+const url = 'https://text-analysis12.p.rapidapi.com/sentiment-analysis/api/v1.1';
+
+function keepResultsACB(data){
+	return data.sentiment;
+  }
+
+return fetch(url, {
+	method: 'POST',
+	headers: {
+		'content-type': 'application/json',
+		'X-RapidAPI-Key': API_KEY,
+		'X-RapidAPI-Host': 'text-analysis12.p.rapidapi.com'
+	},
+	body: JSON.stringify({
+		language:"english",
+		text: text,
+	  }),
+	
+	})
+	.then(response => response.json())
+	.then(data => {
+	  console.log('API Response:', data);
+	  return keepResultsACB(data);
+	})
+	.catch(error => {
+	  console.error('Error:', error);
+	  throw error; // Re-throw the error to propagate it to the next catch block
+	});
+}
   
-  export default fetchSubtitles;
+  
   
