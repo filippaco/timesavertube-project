@@ -36,17 +36,6 @@
     margin-right: 200px;
   }
   
-  .aboutInfo {
-    width: 50%; 
-    max-width: 600px; 
-    text-align: left; 
-  }
-
-  .profileInfo {
-    max-width: 600px;
-    text-align: left;
-    margin-top: 60px;
-  }
 
   .profileText {
     margin-top: 20px;
@@ -298,18 +287,6 @@
   }
 
 
-  .smallSearchBar {
-    display: flex;
-    position: absolute; 
-    top: 0;
-    right: 140px;
-    width: 100%;
-    margin-top: 30px;
-    margin-left: 50px;
-    padding: 10px; 
-    justify-content: center;
-  }
-
   .navigation-container {
     display: flex;
     justify-content: space-between;
@@ -318,18 +295,6 @@
     flex-grow: 1;
   }
 
-  .logo-and-search-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    flex-grow: 1;
-  }
-  
-  .searchBarContent {
-    display: flex;
-    align-items: center;
-  }
 
   .savedTextCard {
     position: absolute;
