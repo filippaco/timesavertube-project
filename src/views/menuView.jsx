@@ -3,33 +3,35 @@ import { auth } from '../firebaseConfig.js';
 
 
 
-function MenuView(props) {
+function MenuView() {
 
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
-  const [isOpen, setIsOpen] = useState(false);
+    const [isLoggedIn, setIsLoggedIn] = useState(false);
+    const [isOpen, setIsOpen] = useState(false);
 
-  const isHomePage = window.location.hash === '#/';
-
-
-  useEffect(() => {
-    // Check the user's authentication status and update the state accordingly
-    const unsubscribe = auth.onAuthStateChanged((user) => {
-      setIsLoggedIn(!!user); // Set to true if user is logged in, false otherwise
-    });
-  
-    return () => {
-      unsubscribe();
-    };
-  }, []);
+    const isHomePage = window.location.hash === '#/';
+    const isOptionsPage = window.location.hash === '#/options';
+    const isAboutPage = window.location.hash === '#/about';
+    const isProfilePage = window.location.hash === '#/profile';
 
 
-    function aboutACB() {
-        window.location.hash = '/about';
-      }
+
+    useEffect(() => {
+      // Check the user's authentication status and update the state accordingly
+      const unsubscribe = auth.onAuthStateChanged((user) => {
+        setIsLoggedIn(!!user); // Set to true if user is logged in, false otherwise
+      });
     
-      const toggleDropdown = () => {
-        setIsOpen(!isOpen);
+      return () => {
+        unsubscribe();
       };
+    }, []);
+
+
+    
+    const toggleDropdown = () => {
+      setIsOpen(!isOpen);
+    };
+
 
     const options = (
         <div className="dropdown-menu">
@@ -38,17 +40,21 @@ function MenuView(props) {
             Home
           </a>
           )} 
+          {!isOptionsPage && (
           <a href="#/options" className="optionsButton">
             Options
           </a>
-          {isLoggedIn && (
+          )}
+          {!isProfilePage && isLoggedIn && (
           <a href="#/profile" className="profileButton">
             Profile
           </a>
-          )}      
+          )}
+          {!isAboutPage && (
           <a href="#/about" className="aboutButton">
             About
-          </a>     
+          </a>  
+          )}   
         </div>
     )
 
