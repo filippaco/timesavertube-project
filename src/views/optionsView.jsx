@@ -29,20 +29,25 @@ function OptionsView(props) {
   }
 
   function saveText() {
-    // If the button is already clicked, do nothing
     if (isSaveButtonClicked) {
       return;
     }
 
-    // Assuming this is where you get the text to save
-    const textToSave = "Your text goes here";
-
-    // Call the saveTextWithSummary function passed as a prop
-    props.saveTextWithSummary(textToSave);
-
-    // Update the state to mark the button as clicked
     setIsSaveButtonClicked(true);
   }
+
+  const handleSave = () => {
+    saveText()
+    // Construct the object to save based on the current text state
+    saveToFirebase(props.text); // Make sure to pass the correct object to save
+    readFromFirebase()
+    .then(value => {
+        console.log("From database:", value.textBody);
+    })
+    .catch(error => {
+        console.error("Error reading from Firebase:", error);
+    });
+};
   
   return (
     
@@ -64,7 +69,7 @@ function OptionsView(props) {
           <div className="saveButton">
             <button
               className={`button ${isSaveButtonClicked ? 'saved' : ''}`}
-              onClick={saveText}
+              onClick={handleSave}
             >
               {isSaveButtonClicked ? 'Saved' : 'Save'}
             </button>

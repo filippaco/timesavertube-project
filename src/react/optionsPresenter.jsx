@@ -53,6 +53,7 @@ observer(
                 onSummaryClick={setSummaryACB}
                 onSentimentClick={setSentimentACB}
                 saveTextWithSummary={handleSaveACB} 
+                text={props.model.textInput?.text || ''}                 
                 />
 
                 <MenuView/>

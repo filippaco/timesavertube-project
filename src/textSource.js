@@ -1,4 +1,4 @@
-import { API_KEY } from "./apiConfig";
+import { API_KEY } from "./apiConfig.js";
 
 function responseACB(resp) {
 	if (!resp.ok) {
