@@ -50,7 +50,7 @@ async setTextSummary() {
       const sentiment = await sentimentAnalysis(this.textInput.text);
       this.currentTextPromiseState.promise = Promise.resolve();
       this.currentTextPromiseState.sentiment = sentiment;
-      this.textInput.text = sentiment;
+      this.textInput.text = "This text has a "+sentiment+" sentiment.";
 
     } else {
       console.warn('No text');
