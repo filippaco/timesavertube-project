@@ -5,6 +5,8 @@ import { observer } from "mobx-react-lite";
 import NavigationView from '../views/navigationView.jsx';
 import MenuView from '../views/menuView.jsx';
 import LoginView from '../views/loginView.jsx';
+import { saveToFirebase } from "../firebaseModel";
+
 
 
 
@@ -24,12 +26,18 @@ observer(
         function handleTextChangeACB(value) {
             props.model.setTextBody(value);
         }
-
         function handleSaveACB(textToSave) {
-            // Implement the logic to save the text with the summary
+            // Here you would implement the actual save logic
             console.log("Saving text with summary:", textToSave);
-            // Add your save logic here, such as updating MobX state or making an API call
-        }
+            // For example, calling the Firebase function:
+            saveToFirebase({ text: textToSave })
+              .then(() => {
+                // Handle successful save
+              })
+              .catch(error => {
+                // Handle any errors
+              });
+          }
 
         function handleStartClickACB(text){
             props.model.handleURL(text);

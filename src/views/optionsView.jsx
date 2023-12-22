@@ -1,7 +1,7 @@
 import NavigationView from "../views/navigationView";
 import React, { useState, useEffect } from 'react';
 import { auth } from '../firebaseConfig.js'; 
-import { saveToFirebase } from "../firebaseModel";
+import { saveToFirebase} from "../firebaseModel";
 
 
 function OptionsView(props) {
@@ -42,6 +42,7 @@ function OptionsView(props) {
       return;
     }
     setIsSaveButtonClicked(true);
+    props.saveTextWithSummary(props.text);
   
     // Assuming props.text is the text you want to save and it's a serializable data type (like String)
     const dataToSave = { text: props.text }; // Create a simple object with only the data you want to save
@@ -49,7 +50,7 @@ function OptionsView(props) {
     saveToFirebase(dataToSave)
       .then(() => {
           console.log("Saved successfully to Firebase");
-          setIsSaveButtonClicked(false); // Reset the save button state
+          setIsSaveButtonClicked(true); // Reset the save button state
       })
       .catch(error => {
           console.error("Error saving to Firebase:", error);

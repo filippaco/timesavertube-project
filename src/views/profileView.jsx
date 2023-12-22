@@ -25,16 +25,21 @@ function ProfileView() {
 
   function readText() {
     readFromFirebase()
-      .then(value => {
-        console.log("From database:", value.textBody);
-        if (value && value.hasOwnProperty('textBody')) {
-          setSavedTexts(prevTexts => [...prevTexts, value.textBody]);
+      .then(data => {
+        // Check if data is an object and has the property 'text'
+        if (data && typeof data === 'object' && data.hasOwnProperty('text')) {
+          setSavedTexts([data.text]); // Set the saved texts to an array containing this single text
+        } else {
+          // If the data is not in the expected format, log for debugging
+          console.log("Unexpected data format from the database, received:", data);
         }
       })
       .catch(error => {
         console.error("Error reading from Firebase:", error);
       });
   }
+  
+  
 
   return (
     <div className="smallLogoContainer">
