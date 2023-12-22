@@ -1,18 +1,4 @@
 import { API_KEY } from "./apiConfig.js";
-
-function responseACB(resp) {
-	if (!resp.ok) {
-	  return resp.text().then(msg => {
-		throw new Error('code:' + resp.status + ', message: ' + msg);
-	  });
-	}
-	return resp.json();
-  }
-  
-  function errorACB(error) {
-	return Promise.reject(error);
-  }
-
   
 export function createSummary(text) {
 	const url = 'https://text-analysis12.p.rapidapi.com/summarize-text/api/v1.1';
@@ -41,7 +27,7 @@ export function createSummary(text) {
 	})
 	.catch(error => {
 	  console.error('Error:', error);
-	  throw error; // Re-throw the error to propagate it to the next catch block
+	  throw error;
 	});
   }
 
@@ -68,7 +54,7 @@ export function createSummary(text) {
 	  return subtitleTexts.join(' ').trim();
 	} catch (error) {
 	  console.error('Error fetching subtitles:', error);
-	  throw error; // This will propagate the error to be handled where the function is called.
+	  throw error;
 	}
   }
 
@@ -99,7 +85,7 @@ return fetch(url, {
 	})
 	.catch(error => {
 	  console.error('Error:', error);
-	  throw error; // Re-throw the error to propagate it to the next catch block
+	  throw error;
 	});
 }
   
