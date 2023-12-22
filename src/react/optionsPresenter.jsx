@@ -14,13 +14,18 @@ observer(
 
         function setSummaryACB(text){
         return props.model.setTextSummary(text)
-      }
+        }
 
       
-    function handleTextChangeACB(value) {
-        props.model.setTextBody(value);
-    }
+        function handleTextChangeACB(value) {
+            props.model.setTextBody(value);
+        }
 
+        function handleSaveACB(textToSave) {
+            // Implement the logic to save the text with the summary
+            console.log("Saving text with summary:", textToSave);
+            // Add your save logic here, such as updating MobX state or making an API call
+        }
 
         return (
             <div>
@@ -35,6 +40,7 @@ observer(
                 
                 <OptionsView 
                 onSummaryClick={setSummaryACB}
+                saveTextWithSummary={handleSaveACB} 
                 />
 
                 <MenuView/>
