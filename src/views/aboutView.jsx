@@ -5,8 +5,6 @@ import timesavertube from '/src/logo.png';
 
 
 function aboutView(){
-    //TODO, add app pitch here and maybe some short info about us (just names?)
-
 
     return (
         <div className="smallLogoContainer">
