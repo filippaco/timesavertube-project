@@ -340,6 +340,25 @@
     list-style: none;
     padding: 0;
   }
+
+  /* Add this to your style.css file */
+
+.savedTextCard {
+  border: 1px solid #ccc; /* Adds a border to the box */
+  padding: 10px; /* Adds some padding inside the box */
+  margin: 10px 0; /* Adds some space above and below the box */
+  max-width: 800px; /* Sets the maximum width of the box */
+  margin-left: auto; /* These two margin auto will */
+  margin-right: auto; /* Center the box on the page */
+  overflow-wrap: break-word; /* Prevents the text from overflowing */
+}
+
+/* To ensure the text inside the box is not too wide */
+.originalText, .summaryText {
+  word-wrap: break-word; /* Breaks the text to prevent overflow */
+  white-space: pre-wrap; /* Preserves spaces and line breaks */
+}
+
 }
 
 /* For dropdown menu */
