@@ -10,12 +10,9 @@ export default function TextView(props) {
     };
 
     return (
-        <div className="containerFlex">
-            <div className="topFlex">
-                <div className="textcontainer" onInput={handleTextChange} onBlur={handleTextChange}>
-                    {props.textBody}
-                </div>
-            </div>
+        <div className="textcontainer" onInput={handleTextChange} onBlur={handleTextChange}>
+            {props.textBody}
         </div>
+
       );
     }
