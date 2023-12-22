@@ -1,7 +1,6 @@
 import NavigationView from "../views/navigationView";
 import React, { useState, useEffect } from 'react';
 import { auth } from '../firebaseConfig.js'; 
-import { saveToFirebase, readFromFirebase } from '/src/firebaseModel.js';
 
 
 function OptionsView(props) {
@@ -20,19 +19,6 @@ function OptionsView(props) {
       unsubscribe();
     };
   }, []);
-
-  function handleSave(){
-    saveText()
-    // Construct the object to save based on the current text state
-    saveToFirebase(props); // Make sure to pass the correct object to save
-    readFromFirebase()
-    .then(value => {
-        console.log("From database:", value.textBody);
-    })
-    .catch(error => {
-        console.error("Error reading from Firebase:", error);
-    });
-};
 
   function summaryClickACB(evt){
     props.onSummaryClick(evt.target.value)
@@ -78,7 +64,7 @@ function OptionsView(props) {
           <div className="saveButton">
             <button
               className={`button ${isSaveButtonClicked ? 'saved' : ''}`}
-              onClick={handleSave}
+              onClick={saveText}
             >
               {isSaveButtonClicked ? 'Saved' : 'Save'}
             </button>

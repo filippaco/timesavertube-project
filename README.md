@@ -11,13 +11,25 @@ The user have the option to log in to the website, which allows them to save the
 
 
 ### What We Have Done
-- Implemented a user interface for pasting YouTube links.
-- We have setup the basic framework code. 
-- Showing the data from one API call.
-- Utilized a text analysis API to perform summarization. 
-- Configured API settings in `apiConfig.js` for secure communication.
-- Set up routing using `react-router-dom` in `ReactRoot.jsx` to navigate between views.
-- Created a `startPresenter.jsx` file to manage the presentation logic for the Start view.
+In the development of TimeSaverTube, our team has implemented various features to enhance the user experience. Here is a breakdown of what we have accomplished so far, including details about different presenters:
+
+- User Interface for Pasting YouTube Links: We have successfully designed and implemented a user-friendly interface that allows users to easily paste YouTube links into our application.
+
+- Basic Framework Code: The foundational framework for our application has been established, providing a solid structure for further development.
+
+- Data Display from API Call: We've integrated an API to extract relevant data, ensuring that information from the provided YouTube links is displayed accurately within the application.
+
+- Text Analysis API Integration: Our application leverages a text analysis API for text summarization and sentiment analysis. This empowers users to quickly digest content without having to navigate through lengthy videos.
+
+- Secure API Configuration: We've taken security seriously by configuring API settings in the apiConfig.js file, ensuring secure communication with external services.
+
+- Routing Implementation: We've set up routing within our application using react-router-dom in ReactRoot.jsx. This allows users to navigate seamlessly between different views and pages.
+
+- Presentation Logic Management: To ensure a smooth user experience, we've created various presenters, including:
+    startPresenter.jsx: Manages the presentation logic for the Start view.
+    optionsPresenter.jsx: Handles presentation logic for the Options view.
+    aboutPresenter.jsx: Manages the presentation logic for the About view.
+    profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts.
 
 ### How to setup
 
@@ -54,6 +66,11 @@ Prerequisities:
       - `aboutPresenter.jsx`: Presenter component for the About view.
       - `profilePresenter.jsx`: Presenter component for the Profile view.
    - `style.css`: CSS file for styling the application.
-   - `apiConfig.js`: Configuration file for API settings.
+   - `firebaseConfig.js`: Configuration file for API settings.
+   - firebaseModel.js: handles Firebase integration, enabling data persistence and synchronization across devices for user-generated content in TimeSaverTube.
+   - resolvePromis.js : A utility module for handling promise resolution and error handling within TimeSaverTube.
+   - textModel.js : Manages text-related operations in TimeSaverTube, including summarization, URL handling, saving, and sentiment analysis.
+   - textSource.js : Provides essential functions for text-related operations in TimeSaverTube, including summarization, subtitles fetching, and sentiment analysis, utilizing external APIs.
+
 
 
