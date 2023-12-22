@@ -25,11 +25,11 @@ In the development of TimeSaverTube, our team has implemented various features t
 
 - Routing Implementation: We've set up routing within our application using react-router-dom in ReactRoot.jsx. This allows users to navigate seamlessly between different views and pages.
 
-- Presentation Logic Management: To ensure a smooth user experience, we've created various presenters, including:
-    startPresenter.jsx: Manages the presentation logic for the Start view, Menu view, and Login view.
-    optionsPresenter.jsx: Handles presentation logic for the Options view, Text view, Menu view, and Login view.
-    aboutPresenter.jsx: Manages the presentation logic for the About view and Menu view.
-    profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts, and Menu view.
+### Presentation Logic Management: To ensure a smooth user experience, we've created various presenters, including:
+- startPresenter.jsx: Manages the presentation logic for the Start view, Menu view, and Login view.
+- optionsPresenter.jsx: Handles presentation logic for the Options view, Text view, Menu view, and Login view    
+- aboutPresenter.jsx: Manages the presentation logic for the About view and Menu view.
+- profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts, and Menu view.
 
 ### How to setup
 
