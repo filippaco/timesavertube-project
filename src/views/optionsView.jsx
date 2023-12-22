@@ -61,18 +61,10 @@ function OptionsView(props) {
   return (
           
           <div className="buttonsParent">
-
         
-          <div className="smallLogoContainer">
           <img src={timesavertube} alt="TimesaverTube Logo" className="smallLogo" onClick={function backToStart(){console.log('Clicked on logo'); window.location.hash = '/';}} />
-        </div>
-
-            <div className="dropdownButton">
-
-
-          </div>
               <div className="summaryButton"> {/*topFlexChild */} 
-                    <button className="button" onClick={summaryClickACB}>Summary</button>
+                  <button className="button" onClick={summaryClickACB}>Summary</button>
               </div>
 
               <div className="sentimentButton">   {/*middleFlexChild */}         

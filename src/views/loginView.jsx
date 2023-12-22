@@ -4,7 +4,7 @@ import { signInWithPopup, signOut } from "firebase/auth";
 
 
 
-export default function LoginView(props) {
+export default function LoginView() {
   const [user, setUser] = useState(null);
 
   useEffect(() => {
