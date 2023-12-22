@@ -57,7 +57,6 @@ Prerequisities:
       - `menuView.jsx`: Component for the drop down menu that is shown on each page.
       - `loginView.jsx`: Component for the login function that is shown on the home page and the options page.
       - `aboutView.jsx`: Component for the about page where the application is explained.
-      - `navigationView.jsx`: Component for the navigation that includes the search bar on the options page, the small logo, and the start button.
       - `profileView.jsx`: Component for the profile page where the users saved texts will be displayed.
    - `react/`: 
       - `ReactRoot.jsx`: Main component setting up routing.

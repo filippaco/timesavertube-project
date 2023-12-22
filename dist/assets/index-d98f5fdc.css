@@ -1,0 +1,422 @@
+/* A debug class, used to separate components graphically during development */
+
+.debug {
+  border-style:solid;
+  
+}  
+
+.right {
+  text-align:right;
+}
+
+.left {
+  text-align:left;
+}
+
+.center {
+  text-align:center;
+}
+
+@media screen and (min-width: 768px){
+  .horizontalFlexParent{ 
+    display:flex;  
+    height:100vh;
+  } 
+
+  
+  .mainContent {
+    display: flex;
+    justify-content: left; 
+    align-items: left;     
+    flex-direction: column;  /* Stack children vertically */
+    padding: 20px;
+    height: 100%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    margin-right: 200px;
+  }
+  
+
+  .profileText {
+    margin-top: 20px;
+  }
+
+
+  .layoutFlex {
+    display: flex;
+    justify-content: center; /* Aligns items on the main axis (horizontal by default) */
+    align-items: center; /* Aligns items on the cross axis (vertical by default) */
+    height: 10vh; /* Sets the height of the container to fill the viewport */
+  }
+
+  
+  .leftSide { 
+    max-width: 30%;
+    max-height : 50%
+  }
+
+  .rightSide {
+    flex:0.8;
+  }
+
+
+  .summaryButton {
+    margin-top: 40%;
+    flex: 0.8;    
+  }
+  
+  .sentimentButton{
+    margin-top: 20%;
+    margin-bottom: 50%;
+    flex: 0.8; 
+  }
+
+  .saveButton {
+    position: absolute;
+    left: 450px;
+    bottom: 125px;
+    flex: 0.8; 
+  }
+  
+  .button.saved {
+    background-color: #ccc; /* Use a grey background color for disabled state */
+    cursor: not-allowed; 
+  }
+
+
+
+  .homeButton, .aboutButton, .profileButton, .optionsButton {
+    background-color: #f2d8b3;
+    color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;  /* Add rounded corners */
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+
+  .buttonsParent {
+    display: flex;
+    float: right;
+    padding: 40px;
+    flex-direction: column;
+    height: 100%; 
+  }
+  
+
+  .button {
+    background-color: #75c8ae; 
+    color: #f5f5f5; 
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; 
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+    width: 200px; 
+    border: 2px solid #5a3d2b;
+    border-radius: 5px; 
+    padding: 10px; /* Padding inside the buttons */
+    margin: 5px auto; /* Centered margin with auto, margin-top and margin-bottom will be 5px */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+  }
+
+  button:hover {
+    background-color: #afc4be; /* Change background color on hover */
+  }
+
+
+  .marginButton {
+    margin-right: 10px; /* Replace with the desired margin */
+    margin-bottom: 20px; /* Add some space below the button */
+  }
+
+
+  .loginButtonContainer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 25px;
+    margin-right: 130px;
+  }
+
+
+  .loginButton {
+    background-color: #75c8ae;
+    color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; 
+    font-weight: bold; 
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  
+  .loginButton:hover {
+    background-color: #afc4be;
+  }
+
+  .infoBoxLogin {
+    position: absolute;
+    top: 40px;
+    right: 50px;
+    width: 200px;
+    background-color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    display: none;
+  }
+  
+  .loginButton:hover .infoBoxLogin {
+    display: block;
+  }
+  
+  .infoTextLogin {
+    font-size: 14px;
+    color: #5a3d2b;
+    margin-bottom: 8px;
+  }
+
+  .infoCircle {
+    position: absolute;
+    top: 410px;
+    right: 460px;
+  }
+  
+  .questionMark {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #5a3d2b;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+    cursor: help;
+  }
+  
+  .infoBox {
+    position: absolute;
+    top: 40px;
+    right: 30x;
+    width: 200px;
+    background-color: #f5f5f5;
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    display: none;
+  }
+  
+  .infoCircle:hover .infoBox {
+    display: block;
+  }
+  
+  .infoText {
+    font-size: 14px;
+    color: #5a3d2b;
+    margin-bottom: 8px;
+  }
+
+
+  .searchBar {
+    /* Centers the search field and button */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .info {
+    font-size: 25px;
+    margin-bottom: 30px;
+    font-style: italic;
+    color: #5a3d2b;
+    text-align: left; 
+  }
+
+
+  .logo {
+    max-width: 100%; 
+    height: auto;
+    width: 500px;
+    margin-bottom: 20px;
+    border-radius: 5px; 
+    margin-top: 30px
+  }
+
+
+  .Bar {
+    height: 45px;
+    width: 600px; 
+    background-color: #f5f5f5; 
+    border: 2px solid #5a3d2b;
+    border-radius: 5px; 
+    margin-bottom: 30px;
+  }
+
+  .startButton {
+    position: absolute;
+    top: 6px;
+    right: 240px; 
+  }
+
+  .startContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 150px;
+  }
+
+  .smallLogo {
+    max-width: 100%; /* Ensure the logo doesn't exceed its original size */
+    height: auto;
+    width: 200px;
+    margin-bottom: 20px; /* Add space between the logo and the title */
+    border-radius: 5px; 
+    margin-top: 30px;
+    margin-right: 20px;
+    position: absolute;
+    top: 10px;
+    left: 30px ;
+  }
+
+
+  .navigation-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    flex-grow: 1;
+  }
+
+
+  .savedTextCard {
+    position: absolute;
+    background-color: #f5f5f5; 
+    border: 2px solid #5a3d2b;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .originalText {
+    font-weight: bold;
+    font-size: 16px;
+    color: #5a3d2b;
+  }
+  
+  .summaryText {
+    font-size: 14px;
+    color: #5a3d2b;
+  }
+  
+  .savedTextsList {
+    list-style: none;
+    padding: 0;
+  }
+
+
+  .savedTextCard {
+    border: 1px solid #5a3d2b; 
+    padding: 10px; 
+    margin: 10px 0; 
+    max-width: 800px; /* Sets the maximum width of the box */
+    margin-left: auto; 
+    margin-right: auto; /* Center the box on the page */
+    overflow-wrap: break-word; /* Prevents the text from overflowing */
+  }
+
+  /* To ensure the text inside the box is not too wide */
+  .originalText, .summaryText {
+    word-wrap: break-word; /* Breaks the text to prevent overflow */
+    white-space: pre-wrap; /* Preserves spaces and line breaks */
+  }
+
+}
+
+/* For dropdown menu */
+.dropdown-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: block;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.dropdown-button {
+  background-color: #75c8ae;
+  color: #f5f5f5;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+  font-size: 16px; 
+  font-weight: bold; 
+  font-family: 'Arial', sans-serif; 
+  width: 100px; 
+  border: 2px solid #5a3d2b;
+  border-radius: 5px; 
+  padding: 10px; 
+  margin: 5px auto; 
+  cursor: pointer; 
+  transition: background-color 0.3s; /* Add a smooth transition for hover effect */
+}
+
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #f2d8b3;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 5px;
+  list-style: none;
+  font-family: 'Arial', sans-serif; 
+  margin: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.dropdown-menu a {
+  text-decoration: none;
+  padding: 5px;
+  width: auto;
+  text-align: center;
+  color: #5a3d2b; 
+  font-family: 'Arial', sans-serif; 
+  font-size: 16px; 
+  font-weight: bold; 
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /* Add a subtle text shadow */
+}
+
+.dropdown-menu li:hover {
+  background-color: #afc4be;
+}
+
+
+body {
+  background-color: #f2d8b3; /* sets the websites background color */
+  overflow: hidden; /* Prevents scrolling */
+}
+
+.textcontainer{
+  position: absolute;
+  top: 25%;
+  left: 40px;
+  width: 40%;
+  height: 50%;
+  padding: 5px;
+  background-color: #f5f5f5;
+  overflow-y: scroll;
+  border: 2px solid #5a3d2b;
+  border-radius: 5px;
+  background-size: 20px 20px;
+  background-image: linear-gradient(180deg, transparent 18%, #ccc 18%, #ccc 19%, transparent 19%);
+}
