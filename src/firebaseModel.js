@@ -56,7 +56,7 @@ function readFromFirebase() {
           if (snapshot.exists()) {
               // Convert the data from Firebase format back to the model format
               const data = snapshot.val();
-              console.log("Data read from Firebase:", data);
+              //console.log("Data read from Firebase:", data);
               return data; // Return the entire data object
           } else {
               console.log("No data available for user:", user.uid);
