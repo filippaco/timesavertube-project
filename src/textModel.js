@@ -1,13 +1,13 @@
 import resolvePromise from "./resolvePromise";
 import {createSummary} from "./textSource";
-import fetchSubtitles from "./textSource";
+import {fetchSubtitles} from "./textSource";
+import { sentimentAnalysis } from "./textSource";
 
 
 export default {
   currentTextPromiseState: {},
   searchParams: {},
   textInput: {},
-  goodUrl: true,
 
 async setTextSummary() {
     if (this.textInput.text) {
@@ -30,11 +30,10 @@ async setTextSummary() {
     const url = this.textInput.text;
 
     if (url.startsWith("https://www.youtube.com/watch?v=")){
-    const videoID = url.replace("https://www.youtube.com/watch?v=", "") //so we only retrieve the videoID
+    const videoID = url.replace("https://www.youtube.com/watch?v=", "")
 
 
-    //const subtitles = await fetchSubtitles(videoID);
-    const subtitles = "NÄÄMEN ffffffffffffffffffffffffffffffffffffffffffffffffffTJNEA";
+    const subtitles = await fetchSubtitles(videoID);
     this.currentTextPromiseState.promise = Promise.resolve();
     this.currentTextPromiseState.subtitles = subtitles;
 
@@ -44,7 +43,19 @@ async setTextSummary() {
    saveTextWithSummary(){
     const summary = createSummary(text);
     setSavedTexts([...savedTexts, { originalText: text, summary }]);
+    },
+
+  async getSentimentAnalysis(){
+    if (this.textInput.text) {
+      const sentiment = await sentimentAnalysis(this.textInput.text);
+      this.currentTextPromiseState.promise = Promise.resolve();
+      this.currentTextPromiseState.sentiment = sentiment;
+      this.textInput.text = sentiment;
+
+    } else {
+      console.warn('No text');
     }
+  }
 }
 
 

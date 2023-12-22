@@ -24,6 +24,10 @@ function OptionsView(props) {
     props.onSummaryClick(evt.target.value)
   }
 
+  function sentimentClickACB(evt){
+    props.onSentimentClick(evt.target.value)
+  }
+
   function saveText() {
     // If the button is already clicked, do nothing
     if (isSaveButtonClicked) {
@@ -52,7 +56,7 @@ function OptionsView(props) {
               </div>
 
               <div className="sentimentButton">   {/*middleFlexChild */}         
-                    <button className="button">Sentiment analysis</button>
+                    <button className="button" onClick={sentimentClickACB}>Sentiment analysis</button>
               </div>
               
                         
