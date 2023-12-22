@@ -1,38 +1,41 @@
 import React, { useState, useEffect } from 'react';
 import '/src/style.css';  
 import timesavertube from '/src/logo.png';
-import { addDoc, collection, getDocs, query, where } from 'firebase/firestore';
 import { auth } from '../firebaseConfig.js';
-import {createSummary} from "../textSource.js"; 
-
+import { readFromFirebase } from '/src/firebaseModel.js';
 
 function ProfileView() {
   const [savedTexts, setSavedTexts] = useState([]);
 
-
-
   useEffect(() => {
-    // Fetch saved texts when the component mounts
-    fetchSavedTexts();
+    // Set up an authentication state listener
+    const unsubscribe = auth.onAuthStateChanged(user => {
+      if (user) {
+        // User is authenticated, fetch data
+        readText();
+      } else {
+        // User is not authenticated
+        console.log("User is not authenticated");
+        // You may handle redirection to login or other logic here
+      }
+    });
+
+    // Clean up the listener when the component unmounts
+    return () => unsubscribe();
   }, []);
 
-  const fetchSavedTexts = async () => {
-    try {
-      if (auth.currentUser) {
-        const userId = auth.currentUser.uid;
-        const textsCollection = collection('texts');
-        const userTextsQuery = query(textsCollection, where('userId', '==', userId));
-        const userTextsSnapshot = await getDocs(userTextsQuery);
-
-        const userTexts = userTextsSnapshot.docs.map((doc) => doc.data());
-        setSavedTexts(userTexts);
-      }
-    } catch (error) {
-      console.error('Error fetching saved texts:', error.message);
-    }
-  };
-
- 
+  function readText() {
+    readFromFirebase()
+      .then(value => {
+        console.log("From database:", value.textBody);
+        if (value && value.hasOwnProperty('textBody')) {
+          setSavedTexts(prevTexts => [...prevTexts, value.textBody]);
+        }
+      })
+      .catch(error => {
+        console.error("Error reading from Firebase:", error);
+      });
+  }
 
   return (
     <div className="smallLogoContainer">
@@ -40,32 +43,26 @@ function ProfileView() {
       <div className="mainContent">
         <div className="info">
           <h1>Your Profile</h1>
-
-
           {savedTexts.length > 0 ? (
-          <div>
-            <h2>Saved Texts:</h2>
-            <ul className="savedTextsList">
+            <div>
+              <h2>Saved Texts:</h2>
+              <ul className="savedTextsList">
               {savedTexts.map((text, index) => (
                 <li key={index} className="profileText">
                   <div className="savedTextCard">
-                    <p className="originalText">{text.originalText}</p>
-                    <p className="summaryText">Summary: {text.summary}</p>
+                    <p className="summaryText">{text}</p>
                   </div>
                 </li>
               ))}
-            </ul>
-          </div>
-        ) : (
-          <p>No texts saved yet.</p>
-        )}
+              </ul>
+            </div>
+          ) : (
+            <p>No texts saved yet.</p>
+          )}
+        </div>
       </div>
     </div>
-  </div>
-
   );
 }
 
 export default ProfileView;
-
-
