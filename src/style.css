@@ -84,11 +84,13 @@
     flex: 0.8; 
   }
   
-  .saveButton:disabled {
+  .button.saved {
     background-color: #ccc; /* Use a grey background color for disabled state */
     cursor: not-allowed; /* Change cursor style for better UX */
     /* Add any additional styling for the disabled state */
   }
+
+
 
   .sentimentButton{
     margin-top: 40%;

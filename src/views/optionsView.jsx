@@ -56,16 +56,17 @@ function OptionsView(props) {
               </div>
               
                         
-              {isLoggedIn ? ( // Render the "Save" button only if the user is logged in
+              {isLoggedIn ? (
           <div className="saveButton">
-          {/*lastFlexChild */}
-          <button className={`button ${isSaveButtonClicked ? 'disabled' : ''}`} onClick={saveText} disabled={isSaveButtonClicked}>
-            Save
-          </button>
-        </div>
-      ) : null}
+            <button
+              className={`button ${isSaveButtonClicked ? 'saved' : ''}`}
+              onClick={saveText}
+            >
+              {isSaveButtonClicked ? 'Saved' : 'Save'}
+            </button>
+          </div>
+        ) : null}
     </div>
   );
 }
-
 export default OptionsView;
