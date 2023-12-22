@@ -25,11 +25,12 @@ In the development of TimeSaverTube, our team has implemented various features t
 
 - Routing Implementation: We've set up routing within our application using react-router-dom in ReactRoot.jsx. This allows users to navigate seamlessly between different views and pages.
 
-- Presentation Logic Management: To ensure a smooth user experience, we've created various presenters, including:
-    startPresenter.jsx: Manages the presentation logic for the Start view.
-    optionsPresenter.jsx: Handles presentation logic for the Options view.
-    aboutPresenter.jsx: Manages the presentation logic for the About view.
-    profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts.
+### Presentation Logic Management
+To ensure a smooth user experience, we've created various presenters, including:
+- startPresenter.jsx: Manages the presentation logic for the Start view, Menu view, and Login view.
+- optionsPresenter.jsx: Handles presentation logic for the Options view, Text view, Menu view, and Login view    
+- aboutPresenter.jsx: Manages the presentation logic for the About view and Menu view.
+- profilePresenter.jsx: Handles presentation logic for the Profile view, where users can view their saved texts, and Menu view.
 
 ### How to setup
 
@@ -45,7 +46,7 @@ Prerequisities:
 
 4. Configure API setting by editig the "apiConfig.js" file with your API credentials. 
 
-5. Start the development server : npm run dev
+5. Start the development server: npm run dev
 
 
 ## Our project file structure 
@@ -60,17 +61,16 @@ Prerequisities:
       - `profileView.jsx`: Component for the profile page where the users saved texts will be displayed.
    - `react/`: 
       - `ReactRoot.jsx`: Main component setting up routing.
-      - `startPresenter.jsx`: Presenter component for the Start view.
-      - `optionsPresenter.jsx`: Presenter component for the Options view.
-      - `aboutPresenter.jsx`: Presenter component for the About view.
-      - `profilePresenter.jsx`: Presenter component for the Profile view.
+      - `startPresenter.jsx`: Presenter component for the Start view, Menu view, and Login view.
+      - `optionsPresenter.jsx`: Presenter component for the Options view, Text view, Menu view, and Login view.
+      - `aboutPresenter.jsx`: Presenter component for the About view and Menu view.
+      - `profilePresenter.jsx`: Presenter component for the Profile view and Menu view.
    - `style.css`: CSS file for styling the application.
    - `apiConfig.js`: Configuration file for API settings.
-   - firebaseConfig.js: central configuration file that provides TimeSaverTube with secure access to Firebase services, enabling user authentication and other Firebase-related functionality within the application.
-   - firebaseModel.js: handles Firebase integration, enabling data persistence and synchronization across devices for user-generated content in TimeSaverTube.
-   - resolvePromis.js : A utility module for handling promise resolution and error handling within TimeSaverTube.
-   - textModel.js : Manages text-related operations in TimeSaverTube, including summarization, URL handling, saving, and sentiment analysis.
-   - textSource.js : Provides essential functions for text-related operations in TimeSaverTube, including summarization, subtitles fetching, and sentiment analysis, utilizing external APIs.
+   - `firebaseConfig`.js: central configuration file that provides TimeSaverTube with secure access to Firebase services, enabling user authentication and other Firebase-related functionality within the application.
+   - `firebaseModel.js`: handles Firebase integration, enabling data persistence and synchronization across devices for user-generated content in TimeSaverTube.
+   - `textModel.js`: Manages text-related operations in TimeSaverTube, including summarization, URL handling, saving, and sentiment analysis.
+   - `textSource.js`: Provides essential functions for text-related operations in TimeSaverTube, including summarization, subtitles fetching, and sentiment analysis, utilizing external APIs.
 
 
 
