@@ -41,10 +41,9 @@ export default function LoginView(props) {
         {auth.currentUser ? 'Log Out' : 'Log In'}
         <div className="infoBoxLogin">
           <p className="infoTextLogin">
-            Log in to access additional features and personalized content.
-          </p>
-          <p className="infoTextLogin">
-            The Google login page will open in a new tab.
+            {auth.currentUser
+              ? 'You are currently logged in. You can now save texts to your profile page.'
+              : 'Log in to access additional features and personalized content.The Google login page will open in a new tab.'}
           </p>
         </div>
       </button>
