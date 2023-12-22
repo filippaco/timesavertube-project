@@ -15,7 +15,7 @@ export default function TextView(props) {
         saveToFirebase(props); // Make sure to pass the correct object to save
         readFromFirebase()
         .then(value => {
-            console.log("From database:", value);
+            console.log("From database:", value.textBody);
         })
         .catch(error => {
             console.error("Error reading from Firebase:", error);
