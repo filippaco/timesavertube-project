@@ -66,10 +66,10 @@ Prerequisities:
       - `profilePresenter.jsx`: Presenter component for the Profile view and Menu view.
    - `style.css`: CSS file for styling the application.
    - `apiConfig.js`: Configuration file for API settings.
-   - firebaseConfig.js: central configuration file that provides TimeSaverTube with secure access to Firebase services, enabling user authentication and other Firebase-related functionality within the application.
-   - firebaseModel.js: handles Firebase integration, enabling data persistence and synchronization across devices for user-generated content in TimeSaverTube.
-   - textModel.js: Manages text-related operations in TimeSaverTube, including summarization, URL handling, saving, and sentiment analysis.
-   - textSource.js: Provides essential functions for text-related operations in TimeSaverTube, including summarization, subtitles fetching, and sentiment analysis, utilizing external APIs.
+   - `firebaseConfig`.js: central configuration file that provides TimeSaverTube with secure access to Firebase services, enabling user authentication and other Firebase-related functionality within the application.
+   - `firebaseModel.js`: handles Firebase integration, enabling data persistence and synchronization across devices for user-generated content in TimeSaverTube.
+   - `textModel.js`: Manages text-related operations in TimeSaverTube, including summarization, URL handling, saving, and sentiment analysis.
+   - `textSource.js`: Provides essential functions for text-related operations in TimeSaverTube, including summarization, subtitles fetching, and sentiment analysis, utilizing external APIs.
 
 
 
